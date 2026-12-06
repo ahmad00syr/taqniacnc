@@ -3,36 +3,61 @@
 // Set category to woodworking or metalworking, or leave it blank.
 // Multiple paths in images share the same captions.
 const projects = [
-  { "id": 1, "category": "woodworking",
-    "images": ["assets/work/job-01.jpg"],
-    "captionEn": "CNC router spindle replacement — furniture workshop",
-    "captionAr": "استبدال محور راوتر CNC — ورشة أثاث" },
+  {
+    "id": 1,
+    "category": "",
+    "images": [
+      "assets/work/JOB (1).webp"
+    ],
+    "captionEn": "",
+    "captionAr": ""
+  },
 
-  { "id": 2, "category": "metalworking",
-    "images": ["assets/work/job-02.jpg"],
-    "captionEn": "Lathe machine installation & alignment — metal fabrication shop",
-    "captionAr": "تركيب وضبط مخرطة بالكامل — ورشة حدادة" },
+  {
+    "id": 2,
+    "category": "",
+    "images": [
+      "assets/work/JOB (2).webp"
+    ],
+    "captionEn": "",
+    "captionAr": ""
+  },
 
-  { "id": 3, "category": "woodworking",
-    "images": ["assets/work/job-03.jpg"],
-    "captionEn": "Panel saw blade and belt repair — cabinet factory",
-    "captionAr": "إصلاح شفرة وسير منشار ألواح — مصنع خزائن" },
+  {
+    "id": 3,
+    "category": "",
+    "images": [
+      "assets/work/JOB (3).webp"
+    ],
+    "captionEn": "",
+    "captionAr": ""
+  },
 
-  { "id": 4, "category": "metalworking",
-    "images": ["assets/work/job-04.jpg"],
-    "captionEn": "CNC plasma cutter control board repair",
-    "captionAr": "إصلاح لوحة تحكم قاطع بلازما CNC" },
+  {
+    "id": 4,
+    "category": "",
+    "images": [
+      "assets/work/JOB (4).webp"
+    ],
+    "captionEn": "",
+    "captionAr": ""
+  },
 
-  { "id": 5, "category": "woodworking",
-    "images": ["assets/work/job-05.jpg"],
-    "captionEn": "Edge bander installation — new production line",
-    "captionAr": "تركيب ماكينة تقفيل حواف — خط إنتاج جديد" },
+  {
+    "id": 5,
+    "category": "",
+    "images": [
+      "assets/work/JOB (5).webp"
+    ],
+    "captionEn": "",
+    "captionAr": ""
+  },
 
   {
     "id": 6,
     "category": "",
     "images": [
-      "assets/work/1 (Large).webp"
+      "assets/work/JOB (6).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -42,7 +67,7 @@ const projects = [
     "id": 7,
     "category": "",
     "images": [
-      "assets/work/IMG 2025-12-11-15-55_03 (Large).webp"
+      "assets/work/JOB (7).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -52,7 +77,7 @@ const projects = [
     "id": 8,
     "category": "",
     "images": [
-      "assets/work/IMG 2026-02-02-14-08_02 (Large).webp"
+      "assets/work/JOB (8).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -62,7 +87,7 @@ const projects = [
     "id": 9,
     "category": "",
     "images": [
-      "assets/work/IMG 2026-04-04-20-42 (Large).webp"
+      "assets/work/JOB (9).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -72,7 +97,7 @@ const projects = [
     "id": 10,
     "category": "",
     "images": [
-      "assets/work/IMG 2026-05-14-17-48_02 (Large).webp"
+      "assets/work/JOB (10).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -82,7 +107,7 @@ const projects = [
     "id": 11,
     "category": "",
     "images": [
-      "assets/work/IMG 2026-05-26-12-52_52 (Large).webp"
+      "assets/work/JOB (11).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -92,7 +117,7 @@ const projects = [
     "id": 12,
     "category": "",
     "images": [
-      "assets/work/IMG 2026-05-26-12-54_130 (Large).webp"
+      "assets/work/JOB (12).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -102,7 +127,7 @@ const projects = [
     "id": 13,
     "category": "",
     "images": [
-      "assets/work/IMG20210424_154828 (Large).webp"
+      "assets/work/JOB (13).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -112,7 +137,7 @@ const projects = [
     "id": 14,
     "category": "",
     "images": [
-      "assets/work/IMG20210429_165525 (Large).webp"
+      "assets/work/JOB (14).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -122,7 +147,7 @@ const projects = [
     "id": 15,
     "category": "",
     "images": [
-      "assets/work/IMG20210429_165616 (Large).webp"
+      "assets/work/JOB (15).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -132,7 +157,7 @@ const projects = [
     "id": 16,
     "category": "",
     "images": [
-      "assets/work/IMG20210430-WA0001 (Large).webp"
+      "assets/work/JOB (16).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -142,7 +167,7 @@ const projects = [
     "id": 17,
     "category": "",
     "images": [
-      "assets/work/IMG_20251211_155418 (Large).webp"
+      "assets/work/JOB (17).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -152,7 +177,7 @@ const projects = [
     "id": 18,
     "category": "",
     "images": [
-      "assets/work/IMG_20251224_133533 (Large).webp"
+      "assets/work/JOB (18).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -162,7 +187,7 @@ const projects = [
     "id": 19,
     "category": "",
     "images": [
-      "assets/work/IMG_20251224_133844 (Large).webp"
+      "assets/work/JOB (19).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -172,7 +197,7 @@ const projects = [
     "id": 20,
     "category": "",
     "images": [
-      "assets/work/IMG_20251231_123303 (Large).webp"
+      "assets/work/JOB (20).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -182,7 +207,7 @@ const projects = [
     "id": 21,
     "category": "",
     "images": [
-      "assets/work/IMG_20260105_115847 (Large).webp"
+      "assets/work/JOB (21).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -192,7 +217,7 @@ const projects = [
     "id": 22,
     "category": "",
     "images": [
-      "assets/work/IMG_20260105_123644 (Large).webp"
+      "assets/work/JOB (22).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -202,7 +227,7 @@ const projects = [
     "id": 23,
     "category": "",
     "images": [
-      "assets/work/IMG_20260202_170958 (Large).webp"
+      "assets/work/JOB (23).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -212,7 +237,7 @@ const projects = [
     "id": 24,
     "category": "",
     "images": [
-      "assets/work/IMG_20260411_145513 (Large).webp"
+      "assets/work/JOB (24).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -222,7 +247,7 @@ const projects = [
     "id": 25,
     "category": "",
     "images": [
-      "assets/work/IMG_20260429_162508 (Large).webp"
+      "assets/work/JOB (25).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -232,7 +257,7 @@ const projects = [
     "id": 26,
     "category": "",
     "images": [
-      "assets/work/IMG_20260429_162520 (Large).webp"
+      "assets/work/JOB (26).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -242,7 +267,7 @@ const projects = [
     "id": 27,
     "category": "",
     "images": [
-      "assets/work/IMG_20260502_164924 (Large).webp"
+      "assets/work/JOB (27).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -252,7 +277,7 @@ const projects = [
     "id": 28,
     "category": "",
     "images": [
-      "assets/work/IMG_20260510_190318 (Large).webp"
+      "assets/work/JOB (28).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -262,7 +287,7 @@ const projects = [
     "id": 29,
     "category": "",
     "images": [
-      "assets/work/IMG_20260516_164005 (Large).webp"
+      "assets/work/JOB (29).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -272,7 +297,7 @@ const projects = [
     "id": 30,
     "category": "",
     "images": [
-      "assets/work/IMG_20260518_140615 (Large).webp"
+      "assets/work/JOB (30).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -282,7 +307,7 @@ const projects = [
     "id": 31,
     "category": "",
     "images": [
-      "assets/work/IMG_20260602_185813 (Large).webp"
+      "assets/work/JOB (31).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -292,7 +317,7 @@ const projects = [
     "id": 32,
     "category": "",
     "images": [
-      "assets/work/IMG_20260608_140451 (Large).webp"
+      "assets/work/JOB (32).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -302,7 +327,7 @@ const projects = [
     "id": 33,
     "category": "",
     "images": [
-      "assets/work/IMG_20260624_100423 (Large).webp"
+      "assets/work/JOB (33).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -312,7 +337,7 @@ const projects = [
     "id": 34,
     "category": "",
     "images": [
-      "assets/work/IMG_20260624_100431 (Large).webp"
+      "assets/work/JOB (34).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -322,7 +347,7 @@ const projects = [
     "id": 35,
     "category": "",
     "images": [
-      "assets/work/IMG_20260624_100521 (Large).webp"
+      "assets/work/JOB (35).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -332,7 +357,7 @@ const projects = [
     "id": 36,
     "category": "",
     "images": [
-      "assets/work/IMG_20260628_162214 (Large).webp"
+      "assets/work/JOB (36).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -342,7 +367,7 @@ const projects = [
     "id": 37,
     "category": "",
     "images": [
-      "assets/work/IMG_20260628_162225 (Large).webp"
+      "assets/work/JOB (37).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -352,7 +377,7 @@ const projects = [
     "id": 38,
     "category": "",
     "images": [
-      "assets/work/IMG_20260720_142135 (Large).webp"
+      "assets/work/JOB (38).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -362,7 +387,7 @@ const projects = [
     "id": 39,
     "category": "",
     "images": [
-      "assets/work/IMG_20260720_142200 (Large).webp"
+      "assets/work/JOB (39).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -372,7 +397,7 @@ const projects = [
     "id": 40,
     "category": "",
     "images": [
-      "assets/work/IMG_20260914_182304 (Large).webp"
+      "assets/work/JOB (40).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -382,7 +407,7 @@ const projects = [
     "id": 41,
     "category": "",
     "images": [
-      "assets/work/IMG_20260914_185030 (Large).webp"
+      "assets/work/JOB (41).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -392,7 +417,7 @@ const projects = [
     "id": 42,
     "category": "",
     "images": [
-      "assets/work/IMG_20260922_180024 (Large).webp"
+      "assets/work/JOB (42).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -402,7 +427,7 @@ const projects = [
     "id": 43,
     "category": "",
     "images": [
-      "assets/work/IMG_20261013_130956 (Large).webp"
+      "assets/work/JOB (43).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -412,7 +437,7 @@ const projects = [
     "id": 44,
     "category": "",
     "images": [
-      "assets/work/IMG_20261018_180342 (Large).webp"
+      "assets/work/JOB (44).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -422,7 +447,7 @@ const projects = [
     "id": 45,
     "category": "",
     "images": [
-      "assets/work/IMG_20261103_122346 (Large).webp"
+      "assets/work/JOB (45).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -432,7 +457,7 @@ const projects = [
     "id": 46,
     "category": "",
     "images": [
-      "assets/work/IMG_20261110_125151 (Large).webp"
+      "assets/work/JOB (46).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -442,7 +467,7 @@ const projects = [
     "id": 47,
     "category": "",
     "images": [
-      "assets/work/IMG_20261118_135218 (Large).webp"
+      "assets/work/JOB (47).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -452,7 +477,7 @@ const projects = [
     "id": 48,
     "category": "",
     "images": [
-      "assets/work/IMG_20261118_135226 (Large).webp"
+      "assets/work/JOB (48).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -462,7 +487,7 @@ const projects = [
     "id": 49,
     "category": "",
     "images": [
-      "assets/work/IMG_20261118_135238 (Large).webp"
+      "assets/work/JOB (49).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -472,7 +497,7 @@ const projects = [
     "id": 50,
     "category": "",
     "images": [
-      "assets/work/IMG_20261118_135317 (Large).webp"
+      "assets/work/JOB (50).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -482,7 +507,7 @@ const projects = [
     "id": 51,
     "category": "",
     "images": [
-      "assets/work/IMG_20261118_135322 (Large).webp"
+      "assets/work/JOB (51).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -492,7 +517,7 @@ const projects = [
     "id": 52,
     "category": "",
     "images": [
-      "assets/work/IMG_20261125_125842 (Large).webp"
+      "assets/work/JOB (52).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -502,7 +527,7 @@ const projects = [
     "id": 53,
     "category": "",
     "images": [
-      "assets/work/IMG_20261125_125951 (Large).webp"
+      "assets/work/JOB (53).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -512,7 +537,7 @@ const projects = [
     "id": 54,
     "category": "",
     "images": [
-      "assets/work/IMG_20261125_161604 (Large).webp"
+      "assets/work/JOB (54).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -522,7 +547,7 @@ const projects = [
     "id": 55,
     "category": "",
     "images": [
-      "assets/work/IMG_20261130_124924 (Large).webp"
+      "assets/work/JOB (55).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -532,7 +557,7 @@ const projects = [
     "id": 56,
     "category": "",
     "images": [
-      "assets/work/IMG_20261202_140041 (Large).webp"
+      "assets/work/JOB (56).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -542,7 +567,7 @@ const projects = [
     "id": 57,
     "category": "",
     "images": [
-      "assets/work/IMG_20261202_140054 (Large).webp"
+      "assets/work/JOB (57).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -552,7 +577,7 @@ const projects = [
     "id": 58,
     "category": "",
     "images": [
-      "assets/work/IMG_20261202_140102 (Large).webp"
+      "assets/work/JOB (58).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -562,7 +587,7 @@ const projects = [
     "id": 59,
     "category": "",
     "images": [
-      "assets/work/IMG_20261202_140130 (Large).webp"
+      "assets/work/JOB (59).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -572,7 +597,7 @@ const projects = [
     "id": 60,
     "category": "",
     "images": [
-      "assets/work/IMG٢٠٢١٠١١٧_١٩٢٨٤٢ (Large).webp"
+      "assets/work/JOB (60).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -582,7 +607,7 @@ const projects = [
     "id": 61,
     "category": "",
     "images": [
-      "assets/work/IMG 2026-05-26-12-54_482 (Large).webp"
+      "assets/work/JOB (61).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -592,7 +617,7 @@ const projects = [
     "id": 62,
     "category": "",
     "images": [
-      "assets/work/IMG 2026-05-26-12-54_489 (Large).webp"
+      "assets/work/JOB (62).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -602,7 +627,7 @@ const projects = [
     "id": 63,
     "category": "",
     "images": [
-      "assets/work/IMG 2026-05-26-12-54_490 (Large).webp"
+      "assets/work/JOB (63).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -612,7 +637,7 @@ const projects = [
     "id": 64,
     "category": "",
     "images": [
-      "assets/work/IMG 2026-05-26-12-55_126 (Large).webp"
+      "assets/work/JOB (64).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -622,7 +647,7 @@ const projects = [
     "id": 65,
     "category": "",
     "images": [
-      "assets/work/IMG20210501_140846 (Large).webp"
+      "assets/work/JOB (65).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -632,7 +657,7 @@ const projects = [
     "id": 66,
     "category": "",
     "images": [
-      "assets/work/IMG20210601-WA0015 (Large).webp"
+      "assets/work/JOB (66).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -642,7 +667,7 @@ const projects = [
     "id": 67,
     "category": "",
     "images": [
-      "assets/work/IMG20210624_145842 (Large).webp"
+      "assets/work/JOB (67).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -652,7 +677,7 @@ const projects = [
     "id": 68,
     "category": "",
     "images": [
-      "assets/work/IMG20210624_145847 (Large).webp"
+      "assets/work/JOB (68).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -662,7 +687,7 @@ const projects = [
     "id": 69,
     "category": "",
     "images": [
-      "assets/work/IMG20210815-WA0000 (Large).webp"
+      "assets/work/JOB (69).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -672,7 +697,7 @@ const projects = [
     "id": 70,
     "category": "",
     "images": [
-      "assets/work/IMG20210817_160251 (Large).webp"
+      "assets/work/JOB (70).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -682,7 +707,7 @@ const projects = [
     "id": 71,
     "category": "",
     "images": [
-      "assets/work/IMG20210821_180535 (Large).webp"
+      "assets/work/JOB (71).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -692,7 +717,7 @@ const projects = [
     "id": 72,
     "category": "",
     "images": [
-      "assets/work/IMG20210821_180540 (Large).webp"
+      "assets/work/JOB (72).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -702,7 +727,7 @@ const projects = [
     "id": 73,
     "category": "",
     "images": [
-      "assets/work/IMG20210830-WA0022 (Large).webp"
+      "assets/work/JOB (73).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -712,7 +737,7 @@ const projects = [
     "id": 74,
     "category": "",
     "images": [
-      "assets/work/IMG20210830-WA0023 (Large).webp"
+      "assets/work/JOB (74).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -722,7 +747,7 @@ const projects = [
     "id": 75,
     "category": "",
     "images": [
-      "assets/work/IMG20210830-WA0024 (Large).webp"
+      "assets/work/JOB (75).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -732,7 +757,7 @@ const projects = [
     "id": 76,
     "category": "",
     "images": [
-      "assets/work/IMG20210906_161636 (Large).webp"
+      "assets/work/JOB (76).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -742,7 +767,7 @@ const projects = [
     "id": 77,
     "category": "",
     "images": [
-      "assets/work/IMG20210909_173010 (Large).webp"
+      "assets/work/JOB (77).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -752,7 +777,7 @@ const projects = [
     "id": 78,
     "category": "",
     "images": [
-      "assets/work/IMG20210914-WA0001 (Large).webp"
+      "assets/work/JOB (78).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -762,7 +787,7 @@ const projects = [
     "id": 79,
     "category": "",
     "images": [
-      "assets/work/IMG20210919-WA0007 (Large).webp"
+      "assets/work/JOB (79).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -772,7 +797,7 @@ const projects = [
     "id": 80,
     "category": "",
     "images": [
-      "assets/work/IMG20211028-WA0001 (Large).webp"
+      "assets/work/JOB (80).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -782,7 +807,7 @@ const projects = [
     "id": 81,
     "category": "",
     "images": [
-      "assets/work/IMG20211028-WA0017 (Large).webp"
+      "assets/work/JOB (81).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -792,7 +817,7 @@ const projects = [
     "id": 82,
     "category": "",
     "images": [
-      "assets/work/IMG20211028-WA0018 (Large).webp"
+      "assets/work/JOB (82).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -802,7 +827,7 @@ const projects = [
     "id": 83,
     "category": "",
     "images": [
-      "assets/work/IMG20211031-WA0020 (Large).webp"
+      "assets/work/JOB (83).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -812,7 +837,7 @@ const projects = [
     "id": 84,
     "category": "",
     "images": [
-      "assets/work/IMG20211101-WA0021 (Large).webp"
+      "assets/work/JOB (84).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -822,7 +847,7 @@ const projects = [
     "id": 85,
     "category": "",
     "images": [
-      "assets/work/IMG20211102-WA0001 (Large).webp"
+      "assets/work/JOB (85).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -832,7 +857,7 @@ const projects = [
     "id": 86,
     "category": "",
     "images": [
-      "assets/work/IMG20211107_135401 (Large).webp"
+      "assets/work/JOB (86).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -842,7 +867,7 @@ const projects = [
     "id": 87,
     "category": "",
     "images": [
-      "assets/work/IMG20211107_135410 (Large).webp"
+      "assets/work/JOB (87).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -852,7 +877,7 @@ const projects = [
     "id": 88,
     "category": "",
     "images": [
-      "assets/work/IMG20211109_140848 (Large).webp"
+      "assets/work/JOB (88).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -862,7 +887,7 @@ const projects = [
     "id": 89,
     "category": "",
     "images": [
-      "assets/work/IMG20211115_094347 (Large).webp"
+      "assets/work/JOB (89).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -872,7 +897,7 @@ const projects = [
     "id": 90,
     "category": "",
     "images": [
-      "assets/work/IMG20211115_094432 (Large).webp"
+      "assets/work/JOB (90).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -882,7 +907,7 @@ const projects = [
     "id": 91,
     "category": "",
     "images": [
-      "assets/work/IMG20211118_171419 (Large).webp"
+      "assets/work/JOB (91).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -892,7 +917,7 @@ const projects = [
     "id": 92,
     "category": "",
     "images": [
-      "assets/work/IMG20211206-WA0000 (Large).webp"
+      "assets/work/JOB (92).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -902,7 +927,7 @@ const projects = [
     "id": 93,
     "category": "",
     "images": [
-      "assets/work/IMG20211208_163255 (Large).webp"
+      "assets/work/JOB (93).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -912,7 +937,7 @@ const projects = [
     "id": 94,
     "category": "",
     "images": [
-      "assets/work/IMG20211216-WA0003 (Large).webp"
+      "assets/work/JOB (94).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -922,7 +947,7 @@ const projects = [
     "id": 95,
     "category": "",
     "images": [
-      "assets/work/IMG20211220-WA0025 (Large).webp"
+      "assets/work/JOB (95).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -932,7 +957,7 @@ const projects = [
     "id": 96,
     "category": "",
     "images": [
-      "assets/work/IMG20211228_144657 (Large).webp"
+      "assets/work/JOB (96).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -942,7 +967,7 @@ const projects = [
     "id": 97,
     "category": "",
     "images": [
-      "assets/work/IMG20211229_101226 (Large).webp"
+      "assets/work/JOB (97).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -952,7 +977,7 @@ const projects = [
     "id": 98,
     "category": "",
     "images": [
-      "assets/work/IMG20211230_153640 (Large).webp"
+      "assets/work/JOB (98).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -962,7 +987,7 @@ const projects = [
     "id": 99,
     "category": "",
     "images": [
-      "assets/work/IMG20220103_171345 (Large).webp"
+      "assets/work/JOB (99).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -972,7 +997,7 @@ const projects = [
     "id": 100,
     "category": "",
     "images": [
-      "assets/work/IMG20220106_101858 (Large).webp"
+      "assets/work/JOB (100).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -982,7 +1007,7 @@ const projects = [
     "id": 101,
     "category": "",
     "images": [
-      "assets/work/IMG20220106_101904 (Large).webp"
+      "assets/work/JOB (101).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -992,7 +1017,7 @@ const projects = [
     "id": 102,
     "category": "",
     "images": [
-      "assets/work/IMG20220106_142331 (Large).webp"
+      "assets/work/JOB (102).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1002,7 +1027,7 @@ const projects = [
     "id": 103,
     "category": "",
     "images": [
-      "assets/work/IMG20220113-WA0001 (Large).webp"
+      "assets/work/JOB (103).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1012,7 +1037,7 @@ const projects = [
     "id": 104,
     "category": "",
     "images": [
-      "assets/work/IMG20220113-WA0007 (Large).webp"
+      "assets/work/JOB (104).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1022,7 +1047,7 @@ const projects = [
     "id": 105,
     "category": "",
     "images": [
-      "assets/work/IMG20220227-WA0003 (Large).webp"
+      "assets/work/JOB (105).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1032,7 +1057,7 @@ const projects = [
     "id": 106,
     "category": "",
     "images": [
-      "assets/work/IMG20220227-WA0004 (Large).webp"
+      "assets/work/JOB (106).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1042,7 +1067,7 @@ const projects = [
     "id": 107,
     "category": "",
     "images": [
-      "assets/work/IMG20220227_120733 (Large).webp"
+      "assets/work/JOB (107).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1052,7 +1077,7 @@ const projects = [
     "id": 108,
     "category": "",
     "images": [
-      "assets/work/IMG20220303_155827 (Large).webp"
+      "assets/work/JOB (108).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1062,7 +1087,7 @@ const projects = [
     "id": 109,
     "category": "",
     "images": [
-      "assets/work/IMG20220312-WA0004 (Large).webp"
+      "assets/work/JOB (109).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1072,7 +1097,7 @@ const projects = [
     "id": 110,
     "category": "",
     "images": [
-      "assets/work/IMG20220312-WA0005 (Large).webp"
+      "assets/work/JOB (110).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1082,7 +1107,7 @@ const projects = [
     "id": 111,
     "category": "",
     "images": [
-      "assets/work/IMG20220314-WA0012 (Large).webp"
+      "assets/work/JOB (111).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1092,7 +1117,7 @@ const projects = [
     "id": 112,
     "category": "",
     "images": [
-      "assets/work/IMG20220316-WA0018 (Large).webp"
+      "assets/work/JOB (112).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1102,7 +1127,7 @@ const projects = [
     "id": 113,
     "category": "",
     "images": [
-      "assets/work/IMG20220405-WA0010 (Large).webp"
+      "assets/work/JOB (113).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1112,7 +1137,7 @@ const projects = [
     "id": 114,
     "category": "",
     "images": [
-      "assets/work/IMG20220405-WA0115 (Large).webp"
+      "assets/work/JOB (114).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1122,7 +1147,7 @@ const projects = [
     "id": 115,
     "category": "",
     "images": [
-      "assets/work/IMG20220405-WA0166 (Large).webp"
+      "assets/work/JOB (115).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1132,7 +1157,7 @@ const projects = [
     "id": 116,
     "category": "",
     "images": [
-      "assets/work/IMG20220413-WA0017 (Large).webp"
+      "assets/work/JOB (116).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1142,7 +1167,7 @@ const projects = [
     "id": 117,
     "category": "",
     "images": [
-      "assets/work/IMG20220413-WA0031 (Large).webp"
+      "assets/work/JOB (117).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1152,7 +1177,7 @@ const projects = [
     "id": 118,
     "category": "",
     "images": [
-      "assets/work/IMG20220424-WA0003 (Large).webp"
+      "assets/work/JOB (118).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1162,7 +1187,7 @@ const projects = [
     "id": 119,
     "category": "",
     "images": [
-      "assets/work/IMG20220427_133641 (Large).webp"
+      "assets/work/JOB (119).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1172,7 +1197,7 @@ const projects = [
     "id": 120,
     "category": "",
     "images": [
-      "assets/work/IMG20220508-WA0031 (Large).webp"
+      "assets/work/JOB (120).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1182,7 +1207,7 @@ const projects = [
     "id": 121,
     "category": "",
     "images": [
-      "assets/work/IMG20220508_145637 (Large).webp"
+      "assets/work/JOB (121).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1192,7 +1217,7 @@ const projects = [
     "id": 122,
     "category": "",
     "images": [
-      "assets/work/IMG20220609-WA0010 (Large).webp"
+      "assets/work/JOB (122).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1202,7 +1227,7 @@ const projects = [
     "id": 123,
     "category": "",
     "images": [
-      "assets/work/IMG20220611_132228 (Large).webp"
+      "assets/work/JOB (123).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1212,7 +1237,7 @@ const projects = [
     "id": 124,
     "category": "",
     "images": [
-      "assets/work/IMG20220615-WA0032 (Large).webp"
+      "assets/work/JOB (124).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1222,7 +1247,7 @@ const projects = [
     "id": 125,
     "category": "",
     "images": [
-      "assets/work/IMG20220618_114445 (Large).webp"
+      "assets/work/JOB (125).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1232,7 +1257,7 @@ const projects = [
     "id": 126,
     "category": "",
     "images": [
-      "assets/work/IMG20220618_114509 (Large).webp"
+      "assets/work/JOB (126).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1242,7 +1267,7 @@ const projects = [
     "id": 127,
     "category": "",
     "images": [
-      "assets/work/IMG20220622-WA0024 (Large).webp"
+      "assets/work/JOB (127).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1252,7 +1277,7 @@ const projects = [
     "id": 128,
     "category": "",
     "images": [
-      "assets/work/IMG20220627_152956 (Large).webp"
+      "assets/work/JOB (128).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1262,7 +1287,7 @@ const projects = [
     "id": 129,
     "category": "",
     "images": [
-      "assets/work/IMG20220628_132725 (Large).webp"
+      "assets/work/JOB (129).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1272,7 +1297,7 @@ const projects = [
     "id": 130,
     "category": "",
     "images": [
-      "assets/work/IMG20220806_120455 (Large).webp"
+      "assets/work/JOB (130).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1282,7 +1307,7 @@ const projects = [
     "id": 131,
     "category": "",
     "images": [
-      "assets/work/IMG20220806_120458 (Large).webp"
+      "assets/work/JOB (131).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1292,7 +1317,7 @@ const projects = [
     "id": 132,
     "category": "",
     "images": [
-      "assets/work/IMG20220905_230233 (Large).webp"
+      "assets/work/JOB (132).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1302,7 +1327,7 @@ const projects = [
     "id": 133,
     "category": "",
     "images": [
-      "assets/work/IMG20220920-WA0034 (Large).webp"
+      "assets/work/JOB (133).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1312,7 +1337,7 @@ const projects = [
     "id": 134,
     "category": "",
     "images": [
-      "assets/work/IMG20221001_134329 (Large).webp"
+      "assets/work/JOB (134).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1322,7 +1347,7 @@ const projects = [
     "id": 135,
     "category": "",
     "images": [
-      "assets/work/IMG20221001_134335 (Large).webp"
+      "assets/work/JOB (135).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1332,7 +1357,7 @@ const projects = [
     "id": 136,
     "category": "",
     "images": [
-      "assets/work/IMG20221022_152525 (Large).webp"
+      "assets/work/JOB (136).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1342,7 +1367,7 @@ const projects = [
     "id": 137,
     "category": "",
     "images": [
-      "assets/work/IMG20221022_152553 (Large).webp"
+      "assets/work/JOB (137).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1352,7 +1377,7 @@ const projects = [
     "id": 138,
     "category": "",
     "images": [
-      "assets/work/IMG20221101-WA0015 (Large).webp"
+      "assets/work/JOB (138).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1362,7 +1387,7 @@ const projects = [
     "id": 139,
     "category": "",
     "images": [
-      "assets/work/IMG20221107_121525 (Large).webp"
+      "assets/work/JOB (139).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1372,7 +1397,7 @@ const projects = [
     "id": 140,
     "category": "",
     "images": [
-      "assets/work/IMG20221124_104239 (Large).webp"
+      "assets/work/JOB (140).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1382,7 +1407,7 @@ const projects = [
     "id": 141,
     "category": "",
     "images": [
-      "assets/work/IMG20221214_133609 (Large).webp"
+      "assets/work/JOB (141).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1392,7 +1417,7 @@ const projects = [
     "id": 142,
     "category": "",
     "images": [
-      "assets/work/IMG20221220-WA0029 (Large).webp"
+      "assets/work/JOB (142).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1402,7 +1427,7 @@ const projects = [
     "id": 143,
     "category": "",
     "images": [
-      "assets/work/IMG20221227_164418 (Large).webp"
+      "assets/work/JOB (143).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1412,7 +1437,7 @@ const projects = [
     "id": 144,
     "category": "",
     "images": [
-      "assets/work/IMG20221231_105834 (Large).webp"
+      "assets/work/JOB (144).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1422,7 +1447,7 @@ const projects = [
     "id": 145,
     "category": "",
     "images": [
-      "assets/work/IMG20230111-WA0049 (Large).webp"
+      "assets/work/JOB (145).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1432,7 +1457,7 @@ const projects = [
     "id": 146,
     "category": "",
     "images": [
-      "assets/work/IMG20230119-WA0014 (Large).webp"
+      "assets/work/JOB (146).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1442,7 +1467,7 @@ const projects = [
     "id": 147,
     "category": "",
     "images": [
-      "assets/work/IMG20230119_153642 (Large).webp"
+      "assets/work/JOB (147).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1452,7 +1477,7 @@ const projects = [
     "id": 148,
     "category": "",
     "images": [
-      "assets/work/IMG20230121-WA0011 (Large).webp"
+      "assets/work/JOB (148).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1462,7 +1487,7 @@ const projects = [
     "id": 149,
     "category": "",
     "images": [
-      "assets/work/IMG20230125_155712 (Large).webp"
+      "assets/work/JOB (149).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1472,7 +1497,7 @@ const projects = [
     "id": 150,
     "category": "",
     "images": [
-      "assets/work/IMG20230125_155726 (Large).webp"
+      "assets/work/JOB (150).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1482,7 +1507,7 @@ const projects = [
     "id": 151,
     "category": "",
     "images": [
-      "assets/work/IMG20230125_155829 (Large).webp"
+      "assets/work/JOB (151).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1492,7 +1517,7 @@ const projects = [
     "id": 152,
     "category": "",
     "images": [
-      "assets/work/IMG20230128_160656 (Large).webp"
+      "assets/work/JOB (152).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1502,7 +1527,7 @@ const projects = [
     "id": 153,
     "category": "",
     "images": [
-      "assets/work/IMG20230129_133301 (Large).webp"
+      "assets/work/JOB (153).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1512,7 +1537,7 @@ const projects = [
     "id": 154,
     "category": "",
     "images": [
-      "assets/work/IMG20230201-WA0023 (Large).webp"
+      "assets/work/JOB (154).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1522,7 +1547,7 @@ const projects = [
     "id": 155,
     "category": "",
     "images": [
-      "assets/work/IMG20230201-WA0078 (Large).webp"
+      "assets/work/JOB (155).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1532,7 +1557,7 @@ const projects = [
     "id": 156,
     "category": "",
     "images": [
-      "assets/work/IMG20230201-WA0079 (Large).webp"
+      "assets/work/JOB (156).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1542,7 +1567,7 @@ const projects = [
     "id": 157,
     "category": "",
     "images": [
-      "assets/work/IMG20230205_133314 (Large).webp"
+      "assets/work/JOB (157).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1552,7 +1577,7 @@ const projects = [
     "id": 158,
     "category": "",
     "images": [
-      "assets/work/IMG20230213-WA0033 (Large).webp"
+      "assets/work/JOB (158).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1562,7 +1587,7 @@ const projects = [
     "id": 159,
     "category": "",
     "images": [
-      "assets/work/IMG20230213-WA0060 (Large).webp"
+      "assets/work/JOB (159).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1572,7 +1597,7 @@ const projects = [
     "id": 160,
     "category": "",
     "images": [
-      "assets/work/IMG20230213-WA0087 (Large).webp"
+      "assets/work/JOB (160).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1582,7 +1607,7 @@ const projects = [
     "id": 161,
     "category": "",
     "images": [
-      "assets/work/IMG20230213_183859 (Large).webp"
+      "assets/work/JOB (161).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1592,7 +1617,7 @@ const projects = [
     "id": 162,
     "category": "",
     "images": [
-      "assets/work/IMG20230220-WA0022 (Large).webp"
+      "assets/work/JOB (162).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1602,7 +1627,7 @@ const projects = [
     "id": 163,
     "category": "",
     "images": [
-      "assets/work/IMG20230220_125610 (Large).webp"
+      "assets/work/JOB (163).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1612,7 +1637,7 @@ const projects = [
     "id": 164,
     "category": "",
     "images": [
-      "assets/work/IMG20230222-WA0033 (Large).webp"
+      "assets/work/JOB (164).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1622,7 +1647,7 @@ const projects = [
     "id": 165,
     "category": "",
     "images": [
-      "assets/work/IMG20230222_163415 (Large).webp"
+      "assets/work/JOB (165).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1632,7 +1657,7 @@ const projects = [
     "id": 166,
     "category": "",
     "images": [
-      "assets/work/IMG20230222_163426 (Large).webp"
+      "assets/work/JOB (166).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1642,7 +1667,7 @@ const projects = [
     "id": 167,
     "category": "",
     "images": [
-      "assets/work/IMG20230225-WA0014 (Large).webp"
+      "assets/work/JOB (167).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1652,7 +1677,7 @@ const projects = [
     "id": 168,
     "category": "",
     "images": [
-      "assets/work/IMG20230301_181718 (Large).webp"
+      "assets/work/JOB (168).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1662,7 +1687,7 @@ const projects = [
     "id": 169,
     "category": "",
     "images": [
-      "assets/work/IMG20230305-WA0176 (Large).webp"
+      "assets/work/JOB (169).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1672,7 +1697,7 @@ const projects = [
     "id": 170,
     "category": "",
     "images": [
-      "assets/work/IMG20230308-WA0000 (Large).webp"
+      "assets/work/JOB (170).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1682,7 +1707,7 @@ const projects = [
     "id": 171,
     "category": "",
     "images": [
-      "assets/work/IMG20230308-WA0001 (Large).webp"
+      "assets/work/JOB (171).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1692,7 +1717,7 @@ const projects = [
     "id": 172,
     "category": "",
     "images": [
-      "assets/work/IMG20230312-WA0002 (Large).webp"
+      "assets/work/JOB (172).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1702,7 +1727,7 @@ const projects = [
     "id": 173,
     "category": "",
     "images": [
-      "assets/work/IMG_20251118_184942 (Large).webp"
+      "assets/work/JOB (173).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1712,7 +1737,7 @@ const projects = [
     "id": 174,
     "category": "",
     "images": [
-      "assets/work/work(001).webp"
+      "assets/work/JOB (174).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1722,7 +1747,7 @@ const projects = [
     "id": 175,
     "category": "",
     "images": [
-      "assets/work/work(10).webp"
+      "assets/work/JOB (175).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1732,7 +1757,7 @@ const projects = [
     "id": 176,
     "category": "",
     "images": [
-      "assets/work/work(100).webp"
+      "assets/work/JOB (176).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1742,7 +1767,7 @@ const projects = [
     "id": 177,
     "category": "",
     "images": [
-      "assets/work/work(101).webp"
+      "assets/work/JOB (177).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1752,7 +1777,7 @@ const projects = [
     "id": 178,
     "category": "",
     "images": [
-      "assets/work/work(102).webp"
+      "assets/work/JOB (178).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1762,7 +1787,7 @@ const projects = [
     "id": 179,
     "category": "",
     "images": [
-      "assets/work/work(103).webp"
+      "assets/work/JOB (179).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1772,7 +1797,7 @@ const projects = [
     "id": 180,
     "category": "",
     "images": [
-      "assets/work/work(104).webp"
+      "assets/work/JOB (180).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1782,7 +1807,7 @@ const projects = [
     "id": 181,
     "category": "",
     "images": [
-      "assets/work/work(105).webp"
+      "assets/work/JOB (181).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1792,7 +1817,7 @@ const projects = [
     "id": 182,
     "category": "",
     "images": [
-      "assets/work/work(106).webp"
+      "assets/work/JOB (182).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1802,7 +1827,7 @@ const projects = [
     "id": 183,
     "category": "",
     "images": [
-      "assets/work/work(107).webp"
+      "assets/work/JOB (183).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1812,7 +1837,7 @@ const projects = [
     "id": 184,
     "category": "",
     "images": [
-      "assets/work/work(108).webp"
+      "assets/work/JOB (184).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1822,7 +1847,7 @@ const projects = [
     "id": 185,
     "category": "",
     "images": [
-      "assets/work/work(109).webp"
+      "assets/work/JOB (185).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1832,7 +1857,7 @@ const projects = [
     "id": 186,
     "category": "",
     "images": [
-      "assets/work/work(11).webp"
+      "assets/work/JOB (186).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1842,7 +1867,7 @@ const projects = [
     "id": 187,
     "category": "",
     "images": [
-      "assets/work/work(110).webp"
+      "assets/work/JOB (187).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1852,7 +1877,7 @@ const projects = [
     "id": 188,
     "category": "",
     "images": [
-      "assets/work/work(111).webp"
+      "assets/work/JOB (188).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1862,7 +1887,7 @@ const projects = [
     "id": 189,
     "category": "",
     "images": [
-      "assets/work/work(112).webp"
+      "assets/work/JOB (189).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1872,7 +1897,7 @@ const projects = [
     "id": 190,
     "category": "",
     "images": [
-      "assets/work/work(113).webp"
+      "assets/work/JOB (190).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1882,7 +1907,7 @@ const projects = [
     "id": 191,
     "category": "",
     "images": [
-      "assets/work/work(114).webp"
+      "assets/work/JOB (191).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1892,7 +1917,7 @@ const projects = [
     "id": 192,
     "category": "",
     "images": [
-      "assets/work/work(115).webp"
+      "assets/work/JOB (192).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1902,7 +1927,7 @@ const projects = [
     "id": 193,
     "category": "",
     "images": [
-      "assets/work/work(116).webp"
+      "assets/work/JOB (193).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1912,7 +1937,7 @@ const projects = [
     "id": 194,
     "category": "",
     "images": [
-      "assets/work/work(117).webp"
+      "assets/work/JOB (194).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1922,7 +1947,7 @@ const projects = [
     "id": 195,
     "category": "",
     "images": [
-      "assets/work/work(118).webp"
+      "assets/work/JOB (195).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1932,7 +1957,7 @@ const projects = [
     "id": 196,
     "category": "",
     "images": [
-      "assets/work/work(119).webp"
+      "assets/work/JOB (196).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1942,7 +1967,7 @@ const projects = [
     "id": 197,
     "category": "",
     "images": [
-      "assets/work/work(12).webp"
+      "assets/work/JOB (197).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1952,7 +1977,7 @@ const projects = [
     "id": 198,
     "category": "",
     "images": [
-      "assets/work/work(120).webp"
+      "assets/work/JOB (198).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1962,7 +1987,7 @@ const projects = [
     "id": 199,
     "category": "",
     "images": [
-      "assets/work/work(121).webp"
+      "assets/work/JOB (199).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1972,7 +1997,7 @@ const projects = [
     "id": 200,
     "category": "",
     "images": [
-      "assets/work/work(122).webp"
+      "assets/work/JOB (200).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1982,7 +2007,7 @@ const projects = [
     "id": 201,
     "category": "",
     "images": [
-      "assets/work/work(123).webp"
+      "assets/work/JOB (201).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -1992,7 +2017,7 @@ const projects = [
     "id": 202,
     "category": "",
     "images": [
-      "assets/work/work(124).webp"
+      "assets/work/JOB (202).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2002,7 +2027,7 @@ const projects = [
     "id": 203,
     "category": "",
     "images": [
-      "assets/work/work(125).webp"
+      "assets/work/JOB (203).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2012,7 +2037,7 @@ const projects = [
     "id": 204,
     "category": "",
     "images": [
-      "assets/work/work(126).webp"
+      "assets/work/JOB (204).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2022,7 +2047,7 @@ const projects = [
     "id": 205,
     "category": "",
     "images": [
-      "assets/work/work(127).webp"
+      "assets/work/JOB (205).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2032,7 +2057,7 @@ const projects = [
     "id": 206,
     "category": "",
     "images": [
-      "assets/work/work(128).webp"
+      "assets/work/JOB (206).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2042,7 +2067,7 @@ const projects = [
     "id": 207,
     "category": "",
     "images": [
-      "assets/work/work(129).webp"
+      "assets/work/JOB (207).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2052,7 +2077,7 @@ const projects = [
     "id": 208,
     "category": "",
     "images": [
-      "assets/work/work(13).webp"
+      "assets/work/JOB (208).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2062,7 +2087,7 @@ const projects = [
     "id": 209,
     "category": "",
     "images": [
-      "assets/work/work(130).webp"
+      "assets/work/JOB (209).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2072,7 +2097,7 @@ const projects = [
     "id": 210,
     "category": "",
     "images": [
-      "assets/work/work(131).webp"
+      "assets/work/JOB (210).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2082,7 +2107,7 @@ const projects = [
     "id": 211,
     "category": "",
     "images": [
-      "assets/work/work(132).webp"
+      "assets/work/JOB (211).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2092,7 +2117,7 @@ const projects = [
     "id": 212,
     "category": "",
     "images": [
-      "assets/work/work(133).webp"
+      "assets/work/JOB (212).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2102,7 +2127,7 @@ const projects = [
     "id": 213,
     "category": "",
     "images": [
-      "assets/work/work(134).webp"
+      "assets/work/JOB (213).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2112,7 +2137,7 @@ const projects = [
     "id": 214,
     "category": "",
     "images": [
-      "assets/work/work(135).webp"
+      "assets/work/JOB (214).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2122,7 +2147,7 @@ const projects = [
     "id": 215,
     "category": "",
     "images": [
-      "assets/work/work(136).webp"
+      "assets/work/JOB (215).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2132,7 +2157,7 @@ const projects = [
     "id": 216,
     "category": "",
     "images": [
-      "assets/work/work(137).webp"
+      "assets/work/JOB (216).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2142,7 +2167,7 @@ const projects = [
     "id": 217,
     "category": "",
     "images": [
-      "assets/work/work(138).webp"
+      "assets/work/JOB (217).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2152,7 +2177,7 @@ const projects = [
     "id": 218,
     "category": "",
     "images": [
-      "assets/work/work(139).webp"
+      "assets/work/JOB (218).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2162,7 +2187,7 @@ const projects = [
     "id": 219,
     "category": "",
     "images": [
-      "assets/work/work(14).webp"
+      "assets/work/JOB (219).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2172,7 +2197,7 @@ const projects = [
     "id": 220,
     "category": "",
     "images": [
-      "assets/work/work(140).webp"
+      "assets/work/JOB (220).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2182,7 +2207,7 @@ const projects = [
     "id": 221,
     "category": "",
     "images": [
-      "assets/work/work(141).webp"
+      "assets/work/JOB (221).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2192,7 +2217,7 @@ const projects = [
     "id": 222,
     "category": "",
     "images": [
-      "assets/work/work(142).webp"
+      "assets/work/JOB (222).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2202,7 +2227,7 @@ const projects = [
     "id": 223,
     "category": "",
     "images": [
-      "assets/work/work(143).webp"
+      "assets/work/JOB (223).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2212,7 +2237,7 @@ const projects = [
     "id": 224,
     "category": "",
     "images": [
-      "assets/work/work(144).webp"
+      "assets/work/JOB (224).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2222,7 +2247,7 @@ const projects = [
     "id": 225,
     "category": "",
     "images": [
-      "assets/work/work(145).webp"
+      "assets/work/JOB (225).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2232,7 +2257,7 @@ const projects = [
     "id": 226,
     "category": "",
     "images": [
-      "assets/work/work(146).webp"
+      "assets/work/JOB (226).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2242,7 +2267,7 @@ const projects = [
     "id": 227,
     "category": "",
     "images": [
-      "assets/work/work(147).webp"
+      "assets/work/JOB (227).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2252,7 +2277,7 @@ const projects = [
     "id": 228,
     "category": "",
     "images": [
-      "assets/work/work(148).webp"
+      "assets/work/JOB (228).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2262,7 +2287,7 @@ const projects = [
     "id": 229,
     "category": "",
     "images": [
-      "assets/work/work(149).webp"
+      "assets/work/JOB (229).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2272,7 +2297,7 @@ const projects = [
     "id": 230,
     "category": "",
     "images": [
-      "assets/work/work(15).webp"
+      "assets/work/JOB (230).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2282,7 +2307,7 @@ const projects = [
     "id": 231,
     "category": "",
     "images": [
-      "assets/work/work(150).webp"
+      "assets/work/JOB (231).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2292,7 +2317,7 @@ const projects = [
     "id": 232,
     "category": "",
     "images": [
-      "assets/work/work(151).webp"
+      "assets/work/JOB (232).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2302,7 +2327,7 @@ const projects = [
     "id": 233,
     "category": "",
     "images": [
-      "assets/work/work(152).webp"
+      "assets/work/JOB (233).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2312,7 +2337,7 @@ const projects = [
     "id": 234,
     "category": "",
     "images": [
-      "assets/work/work(153).webp"
+      "assets/work/JOB (234).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2322,7 +2347,7 @@ const projects = [
     "id": 235,
     "category": "",
     "images": [
-      "assets/work/work(154).webp"
+      "assets/work/JOB (235).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2332,7 +2357,7 @@ const projects = [
     "id": 236,
     "category": "",
     "images": [
-      "assets/work/work(155).webp"
+      "assets/work/JOB (236).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2342,7 +2367,7 @@ const projects = [
     "id": 237,
     "category": "",
     "images": [
-      "assets/work/work(156).webp"
+      "assets/work/JOB (237).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2352,7 +2377,7 @@ const projects = [
     "id": 238,
     "category": "",
     "images": [
-      "assets/work/work(157).webp"
+      "assets/work/JOB (238).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2362,7 +2387,7 @@ const projects = [
     "id": 239,
     "category": "",
     "images": [
-      "assets/work/work(158).webp"
+      "assets/work/JOB (239).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2372,7 +2397,7 @@ const projects = [
     "id": 240,
     "category": "",
     "images": [
-      "assets/work/work(159).webp"
+      "assets/work/JOB (240).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2382,7 +2407,7 @@ const projects = [
     "id": 241,
     "category": "",
     "images": [
-      "assets/work/work(16).webp"
+      "assets/work/JOB (241).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2392,7 +2417,7 @@ const projects = [
     "id": 242,
     "category": "",
     "images": [
-      "assets/work/work(160).webp"
+      "assets/work/JOB (242).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2402,7 +2427,7 @@ const projects = [
     "id": 243,
     "category": "",
     "images": [
-      "assets/work/work(161).webp"
+      "assets/work/JOB (243).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2412,7 +2437,7 @@ const projects = [
     "id": 244,
     "category": "",
     "images": [
-      "assets/work/work(162).webp"
+      "assets/work/JOB (244).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2422,7 +2447,7 @@ const projects = [
     "id": 245,
     "category": "",
     "images": [
-      "assets/work/work(163).webp"
+      "assets/work/JOB (245).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2432,7 +2457,7 @@ const projects = [
     "id": 246,
     "category": "",
     "images": [
-      "assets/work/work(164).webp"
+      "assets/work/JOB (246).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2442,7 +2467,7 @@ const projects = [
     "id": 247,
     "category": "",
     "images": [
-      "assets/work/work(165).webp"
+      "assets/work/JOB (247).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2452,7 +2477,7 @@ const projects = [
     "id": 248,
     "category": "",
     "images": [
-      "assets/work/work(166).webp"
+      "assets/work/JOB (248).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2462,7 +2487,7 @@ const projects = [
     "id": 249,
     "category": "",
     "images": [
-      "assets/work/work(167).webp"
+      "assets/work/JOB (249).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2472,7 +2497,7 @@ const projects = [
     "id": 250,
     "category": "",
     "images": [
-      "assets/work/work(168).webp"
+      "assets/work/JOB (250).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2482,7 +2507,7 @@ const projects = [
     "id": 251,
     "category": "",
     "images": [
-      "assets/work/work(169).webp"
+      "assets/work/JOB (251).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2492,7 +2517,7 @@ const projects = [
     "id": 252,
     "category": "",
     "images": [
-      "assets/work/work(17).webp"
+      "assets/work/JOB (252).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2502,7 +2527,7 @@ const projects = [
     "id": 253,
     "category": "",
     "images": [
-      "assets/work/work(170).webp"
+      "assets/work/JOB (253).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2512,7 +2537,7 @@ const projects = [
     "id": 254,
     "category": "",
     "images": [
-      "assets/work/work(171).webp"
+      "assets/work/JOB (254).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2522,7 +2547,7 @@ const projects = [
     "id": 255,
     "category": "",
     "images": [
-      "assets/work/work(172).webp"
+      "assets/work/JOB (255).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2532,7 +2557,7 @@ const projects = [
     "id": 256,
     "category": "",
     "images": [
-      "assets/work/work(173).webp"
+      "assets/work/JOB (256).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2542,7 +2567,7 @@ const projects = [
     "id": 257,
     "category": "",
     "images": [
-      "assets/work/work(174).webp"
+      "assets/work/JOB (257).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2552,7 +2577,7 @@ const projects = [
     "id": 258,
     "category": "",
     "images": [
-      "assets/work/work(175).webp"
+      "assets/work/JOB (258).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2562,7 +2587,7 @@ const projects = [
     "id": 259,
     "category": "",
     "images": [
-      "assets/work/work(176).webp"
+      "assets/work/JOB (259).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2572,7 +2597,7 @@ const projects = [
     "id": 260,
     "category": "",
     "images": [
-      "assets/work/work(177).webp"
+      "assets/work/JOB (260).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2582,7 +2607,7 @@ const projects = [
     "id": 261,
     "category": "",
     "images": [
-      "assets/work/work(178).webp"
+      "assets/work/JOB (261).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2592,7 +2617,7 @@ const projects = [
     "id": 262,
     "category": "",
     "images": [
-      "assets/work/work(179).webp"
+      "assets/work/JOB (262).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2602,7 +2627,7 @@ const projects = [
     "id": 263,
     "category": "",
     "images": [
-      "assets/work/work(18).webp"
+      "assets/work/JOB (263).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2612,7 +2637,7 @@ const projects = [
     "id": 264,
     "category": "",
     "images": [
-      "assets/work/work(180).webp"
+      "assets/work/JOB (264).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2622,7 +2647,7 @@ const projects = [
     "id": 265,
     "category": "",
     "images": [
-      "assets/work/work(181).webp"
+      "assets/work/JOB (265).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2632,7 +2657,7 @@ const projects = [
     "id": 266,
     "category": "",
     "images": [
-      "assets/work/work(182).webp"
+      "assets/work/JOB (266).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2642,7 +2667,7 @@ const projects = [
     "id": 267,
     "category": "",
     "images": [
-      "assets/work/work(183).webp"
+      "assets/work/JOB (267).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2652,7 +2677,7 @@ const projects = [
     "id": 268,
     "category": "",
     "images": [
-      "assets/work/work(184).webp"
+      "assets/work/JOB (268).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2662,7 +2687,7 @@ const projects = [
     "id": 269,
     "category": "",
     "images": [
-      "assets/work/work(185).webp"
+      "assets/work/JOB (269).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2672,7 +2697,7 @@ const projects = [
     "id": 270,
     "category": "",
     "images": [
-      "assets/work/work(186).webp"
+      "assets/work/JOB (270).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2682,7 +2707,7 @@ const projects = [
     "id": 271,
     "category": "",
     "images": [
-      "assets/work/work(187).webp"
+      "assets/work/JOB (271).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2692,7 +2717,7 @@ const projects = [
     "id": 272,
     "category": "",
     "images": [
-      "assets/work/work(188).webp"
+      "assets/work/JOB (272).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2702,7 +2727,7 @@ const projects = [
     "id": 273,
     "category": "",
     "images": [
-      "assets/work/work(189).webp"
+      "assets/work/JOB (273).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2712,7 +2737,7 @@ const projects = [
     "id": 274,
     "category": "",
     "images": [
-      "assets/work/work(19).webp"
+      "assets/work/JOB (274).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2722,7 +2747,7 @@ const projects = [
     "id": 275,
     "category": "",
     "images": [
-      "assets/work/work(190).webp"
+      "assets/work/JOB (275).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2732,7 +2757,7 @@ const projects = [
     "id": 276,
     "category": "",
     "images": [
-      "assets/work/work(191).webp"
+      "assets/work/JOB (276).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2742,7 +2767,7 @@ const projects = [
     "id": 277,
     "category": "",
     "images": [
-      "assets/work/work(192).webp"
+      "assets/work/JOB (277).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2752,7 +2777,7 @@ const projects = [
     "id": 278,
     "category": "",
     "images": [
-      "assets/work/work(193).webp"
+      "assets/work/JOB (278).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2762,7 +2787,7 @@ const projects = [
     "id": 279,
     "category": "",
     "images": [
-      "assets/work/work(194).webp"
+      "assets/work/JOB (279).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2772,7 +2797,7 @@ const projects = [
     "id": 280,
     "category": "",
     "images": [
-      "assets/work/work(195).webp"
+      "assets/work/JOB (280).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2782,7 +2807,7 @@ const projects = [
     "id": 281,
     "category": "",
     "images": [
-      "assets/work/work(196).webp"
+      "assets/work/JOB (281).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2792,7 +2817,7 @@ const projects = [
     "id": 282,
     "category": "",
     "images": [
-      "assets/work/work(197).webp"
+      "assets/work/JOB (282).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2802,7 +2827,7 @@ const projects = [
     "id": 283,
     "category": "",
     "images": [
-      "assets/work/work(198).webp"
+      "assets/work/JOB (283).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2812,7 +2837,7 @@ const projects = [
     "id": 284,
     "category": "",
     "images": [
-      "assets/work/work(199).webp"
+      "assets/work/JOB (284).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2822,7 +2847,7 @@ const projects = [
     "id": 285,
     "category": "",
     "images": [
-      "assets/work/work(2).webp"
+      "assets/work/JOB (285).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2832,7 +2857,7 @@ const projects = [
     "id": 286,
     "category": "",
     "images": [
-      "assets/work/work(20).webp"
+      "assets/work/JOB (286).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2842,7 +2867,7 @@ const projects = [
     "id": 287,
     "category": "",
     "images": [
-      "assets/work/work(200).webp"
+      "assets/work/JOB (287).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2852,7 +2877,7 @@ const projects = [
     "id": 288,
     "category": "",
     "images": [
-      "assets/work/work(201).webp"
+      "assets/work/JOB (288).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2862,7 +2887,7 @@ const projects = [
     "id": 289,
     "category": "",
     "images": [
-      "assets/work/work(202).webp"
+      "assets/work/JOB (289).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2872,7 +2897,7 @@ const projects = [
     "id": 290,
     "category": "",
     "images": [
-      "assets/work/work(203).webp"
+      "assets/work/JOB (290).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2882,7 +2907,7 @@ const projects = [
     "id": 291,
     "category": "",
     "images": [
-      "assets/work/work(204).webp"
+      "assets/work/JOB (291).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2892,7 +2917,7 @@ const projects = [
     "id": 292,
     "category": "",
     "images": [
-      "assets/work/work(205).webp"
+      "assets/work/JOB (292).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2902,7 +2927,7 @@ const projects = [
     "id": 293,
     "category": "",
     "images": [
-      "assets/work/work(206).webp"
+      "assets/work/JOB (293).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2912,7 +2937,7 @@ const projects = [
     "id": 294,
     "category": "",
     "images": [
-      "assets/work/work(207).webp"
+      "assets/work/JOB (294).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2922,7 +2947,7 @@ const projects = [
     "id": 295,
     "category": "",
     "images": [
-      "assets/work/work(208).webp"
+      "assets/work/JOB (295).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2932,7 +2957,7 @@ const projects = [
     "id": 296,
     "category": "",
     "images": [
-      "assets/work/work(209).webp"
+      "assets/work/JOB (296).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2942,7 +2967,7 @@ const projects = [
     "id": 297,
     "category": "",
     "images": [
-      "assets/work/work(21).webp"
+      "assets/work/JOB (297).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2952,7 +2977,7 @@ const projects = [
     "id": 298,
     "category": "",
     "images": [
-      "assets/work/work(210).webp"
+      "assets/work/JOB (298).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2962,7 +2987,7 @@ const projects = [
     "id": 299,
     "category": "",
     "images": [
-      "assets/work/work(211).webp"
+      "assets/work/JOB (299).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2972,7 +2997,7 @@ const projects = [
     "id": 300,
     "category": "",
     "images": [
-      "assets/work/work(212).webp"
+      "assets/work/JOB (300).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2982,7 +3007,7 @@ const projects = [
     "id": 301,
     "category": "",
     "images": [
-      "assets/work/work(213).webp"
+      "assets/work/JOB (301).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -2992,7 +3017,7 @@ const projects = [
     "id": 302,
     "category": "",
     "images": [
-      "assets/work/work(214).webp"
+      "assets/work/JOB (302).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3002,7 +3027,7 @@ const projects = [
     "id": 303,
     "category": "",
     "images": [
-      "assets/work/work(215).webp"
+      "assets/work/JOB (303).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3012,7 +3037,7 @@ const projects = [
     "id": 304,
     "category": "",
     "images": [
-      "assets/work/work(216).webp"
+      "assets/work/JOB (304).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3022,7 +3047,7 @@ const projects = [
     "id": 305,
     "category": "",
     "images": [
-      "assets/work/work(217).webp"
+      "assets/work/JOB (305).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3032,7 +3057,7 @@ const projects = [
     "id": 306,
     "category": "",
     "images": [
-      "assets/work/work(218).webp"
+      "assets/work/JOB (306).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3042,7 +3067,7 @@ const projects = [
     "id": 307,
     "category": "",
     "images": [
-      "assets/work/work(219).webp"
+      "assets/work/JOB (307).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3052,7 +3077,7 @@ const projects = [
     "id": 308,
     "category": "",
     "images": [
-      "assets/work/work(22).webp"
+      "assets/work/JOB (308).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3062,7 +3087,7 @@ const projects = [
     "id": 309,
     "category": "",
     "images": [
-      "assets/work/work(220).webp"
+      "assets/work/JOB (309).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3072,7 +3097,7 @@ const projects = [
     "id": 310,
     "category": "",
     "images": [
-      "assets/work/work(221).webp"
+      "assets/work/JOB (310).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3082,7 +3107,7 @@ const projects = [
     "id": 311,
     "category": "",
     "images": [
-      "assets/work/work(222).webp"
+      "assets/work/JOB (311).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3092,7 +3117,7 @@ const projects = [
     "id": 312,
     "category": "",
     "images": [
-      "assets/work/work(223).webp"
+      "assets/work/JOB (312).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3102,7 +3127,7 @@ const projects = [
     "id": 313,
     "category": "",
     "images": [
-      "assets/work/work(224).webp"
+      "assets/work/JOB (313).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3112,7 +3137,7 @@ const projects = [
     "id": 314,
     "category": "",
     "images": [
-      "assets/work/work(225).webp"
+      "assets/work/JOB (314).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3122,7 +3147,7 @@ const projects = [
     "id": 315,
     "category": "",
     "images": [
-      "assets/work/work(226).webp"
+      "assets/work/JOB (315).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3132,7 +3157,7 @@ const projects = [
     "id": 316,
     "category": "",
     "images": [
-      "assets/work/work(227).webp"
+      "assets/work/JOB (316).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3142,7 +3167,7 @@ const projects = [
     "id": 317,
     "category": "",
     "images": [
-      "assets/work/work(228).webp"
+      "assets/work/JOB (317).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3152,7 +3177,7 @@ const projects = [
     "id": 318,
     "category": "",
     "images": [
-      "assets/work/work(229).webp"
+      "assets/work/JOB (318).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3162,7 +3187,7 @@ const projects = [
     "id": 319,
     "category": "",
     "images": [
-      "assets/work/work(23).webp"
+      "assets/work/JOB (319).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3172,7 +3197,7 @@ const projects = [
     "id": 320,
     "category": "",
     "images": [
-      "assets/work/work(230).webp"
+      "assets/work/JOB (320).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3182,7 +3207,7 @@ const projects = [
     "id": 321,
     "category": "",
     "images": [
-      "assets/work/work(231).webp"
+      "assets/work/JOB (321).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3192,7 +3217,7 @@ const projects = [
     "id": 322,
     "category": "",
     "images": [
-      "assets/work/work(232).webp"
+      "assets/work/JOB (322).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3202,7 +3227,7 @@ const projects = [
     "id": 323,
     "category": "",
     "images": [
-      "assets/work/work(233).webp"
+      "assets/work/JOB (323).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3212,7 +3237,7 @@ const projects = [
     "id": 324,
     "category": "",
     "images": [
-      "assets/work/work(234).webp"
+      "assets/work/JOB (324).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3222,7 +3247,7 @@ const projects = [
     "id": 325,
     "category": "",
     "images": [
-      "assets/work/work(235).webp"
+      "assets/work/JOB (325).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3232,7 +3257,7 @@ const projects = [
     "id": 326,
     "category": "",
     "images": [
-      "assets/work/work(236).webp"
+      "assets/work/JOB (326).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3242,7 +3267,7 @@ const projects = [
     "id": 327,
     "category": "",
     "images": [
-      "assets/work/work(237).webp"
+      "assets/work/JOB (327).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3252,7 +3277,7 @@ const projects = [
     "id": 328,
     "category": "",
     "images": [
-      "assets/work/work(238).webp"
+      "assets/work/JOB (328).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3262,7 +3287,7 @@ const projects = [
     "id": 329,
     "category": "",
     "images": [
-      "assets/work/work(239).webp"
+      "assets/work/JOB (329).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3272,7 +3297,7 @@ const projects = [
     "id": 330,
     "category": "",
     "images": [
-      "assets/work/work(24).webp"
+      "assets/work/JOB (330).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3282,7 +3307,7 @@ const projects = [
     "id": 331,
     "category": "",
     "images": [
-      "assets/work/work(240).webp"
+      "assets/work/JOB (331).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3292,7 +3317,7 @@ const projects = [
     "id": 332,
     "category": "",
     "images": [
-      "assets/work/work(241).webp"
+      "assets/work/JOB (332).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3302,7 +3327,7 @@ const projects = [
     "id": 333,
     "category": "",
     "images": [
-      "assets/work/work(242).webp"
+      "assets/work/JOB (333).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3312,7 +3337,7 @@ const projects = [
     "id": 334,
     "category": "",
     "images": [
-      "assets/work/work(243).webp"
+      "assets/work/JOB (334).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3322,7 +3347,7 @@ const projects = [
     "id": 335,
     "category": "",
     "images": [
-      "assets/work/work(244).webp"
+      "assets/work/JOB (335).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3332,7 +3357,7 @@ const projects = [
     "id": 336,
     "category": "",
     "images": [
-      "assets/work/work(245).webp"
+      "assets/work/JOB (336).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3342,7 +3367,7 @@ const projects = [
     "id": 337,
     "category": "",
     "images": [
-      "assets/work/work(246).webp"
+      "assets/work/JOB (337).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3352,7 +3377,7 @@ const projects = [
     "id": 338,
     "category": "",
     "images": [
-      "assets/work/work(247).webp"
+      "assets/work/JOB (338).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3362,7 +3387,7 @@ const projects = [
     "id": 339,
     "category": "",
     "images": [
-      "assets/work/work(248).webp"
+      "assets/work/JOB (339).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3372,7 +3397,7 @@ const projects = [
     "id": 340,
     "category": "",
     "images": [
-      "assets/work/work(249).webp"
+      "assets/work/JOB (340).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3382,7 +3407,7 @@ const projects = [
     "id": 341,
     "category": "",
     "images": [
-      "assets/work/work(25).webp"
+      "assets/work/JOB (341).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3392,7 +3417,7 @@ const projects = [
     "id": 342,
     "category": "",
     "images": [
-      "assets/work/work(250).webp"
+      "assets/work/JOB (342).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3402,7 +3427,7 @@ const projects = [
     "id": 343,
     "category": "",
     "images": [
-      "assets/work/work(251).webp"
+      "assets/work/JOB (343).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3412,7 +3437,7 @@ const projects = [
     "id": 344,
     "category": "",
     "images": [
-      "assets/work/work(252).webp"
+      "assets/work/JOB (344).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3422,7 +3447,7 @@ const projects = [
     "id": 345,
     "category": "",
     "images": [
-      "assets/work/work(253).webp"
+      "assets/work/JOB (345).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3432,7 +3457,7 @@ const projects = [
     "id": 346,
     "category": "",
     "images": [
-      "assets/work/work(254).webp"
+      "assets/work/JOB (346).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3442,7 +3467,7 @@ const projects = [
     "id": 347,
     "category": "",
     "images": [
-      "assets/work/work(255).webp"
+      "assets/work/JOB (347).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3452,7 +3477,7 @@ const projects = [
     "id": 348,
     "category": "",
     "images": [
-      "assets/work/work(256).webp"
+      "assets/work/JOB (348).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3462,7 +3487,7 @@ const projects = [
     "id": 349,
     "category": "",
     "images": [
-      "assets/work/work(257).webp"
+      "assets/work/JOB (349).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3472,7 +3497,7 @@ const projects = [
     "id": 350,
     "category": "",
     "images": [
-      "assets/work/work(258).webp"
+      "assets/work/JOB (350).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3482,7 +3507,7 @@ const projects = [
     "id": 351,
     "category": "",
     "images": [
-      "assets/work/work(259).webp"
+      "assets/work/JOB (351).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3492,7 +3517,7 @@ const projects = [
     "id": 352,
     "category": "",
     "images": [
-      "assets/work/work(26).webp"
+      "assets/work/JOB (352).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3502,7 +3527,7 @@ const projects = [
     "id": 353,
     "category": "",
     "images": [
-      "assets/work/work(260).webp"
+      "assets/work/JOB (353).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3512,7 +3537,7 @@ const projects = [
     "id": 354,
     "category": "",
     "images": [
-      "assets/work/work(261).webp"
+      "assets/work/JOB (354).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3522,7 +3547,7 @@ const projects = [
     "id": 355,
     "category": "",
     "images": [
-      "assets/work/work(262).webp"
+      "assets/work/JOB (355).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3532,7 +3557,7 @@ const projects = [
     "id": 356,
     "category": "",
     "images": [
-      "assets/work/work(263).webp"
+      "assets/work/JOB (356).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3542,7 +3567,7 @@ const projects = [
     "id": 357,
     "category": "",
     "images": [
-      "assets/work/work(264).webp"
+      "assets/work/JOB (357).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3552,7 +3577,7 @@ const projects = [
     "id": 358,
     "category": "",
     "images": [
-      "assets/work/work(265).webp"
+      "assets/work/JOB (358).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3562,7 +3587,7 @@ const projects = [
     "id": 359,
     "category": "",
     "images": [
-      "assets/work/work(266).webp"
+      "assets/work/JOB (359).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3572,7 +3597,7 @@ const projects = [
     "id": 360,
     "category": "",
     "images": [
-      "assets/work/work(267).webp"
+      "assets/work/JOB (360).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3582,7 +3607,7 @@ const projects = [
     "id": 361,
     "category": "",
     "images": [
-      "assets/work/work(268).webp"
+      "assets/work/JOB (361).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3592,7 +3617,7 @@ const projects = [
     "id": 362,
     "category": "",
     "images": [
-      "assets/work/work(269).webp"
+      "assets/work/JOB (362).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3602,7 +3627,7 @@ const projects = [
     "id": 363,
     "category": "",
     "images": [
-      "assets/work/work(27).webp"
+      "assets/work/JOB (363).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3612,7 +3637,7 @@ const projects = [
     "id": 364,
     "category": "",
     "images": [
-      "assets/work/work(270).webp"
+      "assets/work/JOB (364).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3622,7 +3647,7 @@ const projects = [
     "id": 365,
     "category": "",
     "images": [
-      "assets/work/work(271).webp"
+      "assets/work/JOB (365).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3632,7 +3657,7 @@ const projects = [
     "id": 366,
     "category": "",
     "images": [
-      "assets/work/work(272).webp"
+      "assets/work/JOB (366).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3642,7 +3667,7 @@ const projects = [
     "id": 367,
     "category": "",
     "images": [
-      "assets/work/work(273).webp"
+      "assets/work/JOB (367).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3652,7 +3677,7 @@ const projects = [
     "id": 368,
     "category": "",
     "images": [
-      "assets/work/work(274).webp"
+      "assets/work/JOB (368).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3662,7 +3687,7 @@ const projects = [
     "id": 369,
     "category": "",
     "images": [
-      "assets/work/work(275).webp"
+      "assets/work/JOB (369).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3672,7 +3697,7 @@ const projects = [
     "id": 370,
     "category": "",
     "images": [
-      "assets/work/work(276).webp"
+      "assets/work/JOB (370).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3682,7 +3707,7 @@ const projects = [
     "id": 371,
     "category": "",
     "images": [
-      "assets/work/work(277).webp"
+      "assets/work/JOB (371).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3692,7 +3717,7 @@ const projects = [
     "id": 372,
     "category": "",
     "images": [
-      "assets/work/work(278).webp"
+      "assets/work/JOB (372).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3702,7 +3727,7 @@ const projects = [
     "id": 373,
     "category": "",
     "images": [
-      "assets/work/work(279).webp"
+      "assets/work/JOB (373).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3712,7 +3737,7 @@ const projects = [
     "id": 374,
     "category": "",
     "images": [
-      "assets/work/work(28).webp"
+      "assets/work/JOB (374).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3722,7 +3747,7 @@ const projects = [
     "id": 375,
     "category": "",
     "images": [
-      "assets/work/work(280).webp"
+      "assets/work/JOB (375).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3732,7 +3757,7 @@ const projects = [
     "id": 376,
     "category": "",
     "images": [
-      "assets/work/work(281).webp"
+      "assets/work/JOB (376).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3742,7 +3767,7 @@ const projects = [
     "id": 377,
     "category": "",
     "images": [
-      "assets/work/work(282).webp"
+      "assets/work/JOB (377).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3752,7 +3777,7 @@ const projects = [
     "id": 378,
     "category": "",
     "images": [
-      "assets/work/work(283).webp"
+      "assets/work/JOB (378).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3762,7 +3787,7 @@ const projects = [
     "id": 379,
     "category": "",
     "images": [
-      "assets/work/work(284).webp"
+      "assets/work/JOB (379).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3772,7 +3797,7 @@ const projects = [
     "id": 380,
     "category": "",
     "images": [
-      "assets/work/work(285).webp"
+      "assets/work/JOB (380).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3782,7 +3807,7 @@ const projects = [
     "id": 381,
     "category": "",
     "images": [
-      "assets/work/work(286).webp"
+      "assets/work/JOB (381).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3792,7 +3817,7 @@ const projects = [
     "id": 382,
     "category": "",
     "images": [
-      "assets/work/work(287).webp"
+      "assets/work/JOB (382).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3802,7 +3827,7 @@ const projects = [
     "id": 383,
     "category": "",
     "images": [
-      "assets/work/work(288).webp"
+      "assets/work/JOB (383).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3812,7 +3837,7 @@ const projects = [
     "id": 384,
     "category": "",
     "images": [
-      "assets/work/work(289).webp"
+      "assets/work/JOB (384).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3822,7 +3847,7 @@ const projects = [
     "id": 385,
     "category": "",
     "images": [
-      "assets/work/work(29).webp"
+      "assets/work/JOB (385).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3832,7 +3857,7 @@ const projects = [
     "id": 386,
     "category": "",
     "images": [
-      "assets/work/work(290).webp"
+      "assets/work/JOB (386).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3842,7 +3867,7 @@ const projects = [
     "id": 387,
     "category": "",
     "images": [
-      "assets/work/work(291).webp"
+      "assets/work/JOB (387).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3852,7 +3877,7 @@ const projects = [
     "id": 388,
     "category": "",
     "images": [
-      "assets/work/work(292).webp"
+      "assets/work/JOB (388).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3862,7 +3887,7 @@ const projects = [
     "id": 389,
     "category": "",
     "images": [
-      "assets/work/work(293).webp"
+      "assets/work/JOB (389).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3872,7 +3897,7 @@ const projects = [
     "id": 390,
     "category": "",
     "images": [
-      "assets/work/work(294).webp"
+      "assets/work/JOB (390).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3882,7 +3907,7 @@ const projects = [
     "id": 391,
     "category": "",
     "images": [
-      "assets/work/work(295).webp"
+      "assets/work/JOB (391).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3892,7 +3917,7 @@ const projects = [
     "id": 392,
     "category": "",
     "images": [
-      "assets/work/work(296).webp"
+      "assets/work/JOB (392).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3902,7 +3927,7 @@ const projects = [
     "id": 393,
     "category": "",
     "images": [
-      "assets/work/work(297).webp"
+      "assets/work/JOB (393).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3912,7 +3937,7 @@ const projects = [
     "id": 394,
     "category": "",
     "images": [
-      "assets/work/work(298).webp"
+      "assets/work/JOB (394).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3922,7 +3947,7 @@ const projects = [
     "id": 395,
     "category": "",
     "images": [
-      "assets/work/work(299).webp"
+      "assets/work/JOB (395).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3932,7 +3957,7 @@ const projects = [
     "id": 396,
     "category": "",
     "images": [
-      "assets/work/work(3).webp"
+      "assets/work/JOB (396).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3942,7 +3967,7 @@ const projects = [
     "id": 397,
     "category": "",
     "images": [
-      "assets/work/work(30).webp"
+      "assets/work/JOB (397).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3952,7 +3977,7 @@ const projects = [
     "id": 398,
     "category": "",
     "images": [
-      "assets/work/work(300).webp"
+      "assets/work/JOB (398).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3962,7 +3987,7 @@ const projects = [
     "id": 399,
     "category": "",
     "images": [
-      "assets/work/work(301).webp"
+      "assets/work/JOB (399).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3972,7 +3997,7 @@ const projects = [
     "id": 400,
     "category": "",
     "images": [
-      "assets/work/work(302).webp"
+      "assets/work/JOB (400).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3982,7 +4007,7 @@ const projects = [
     "id": 401,
     "category": "",
     "images": [
-      "assets/work/work(303).webp"
+      "assets/work/JOB (401).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -3992,7 +4017,7 @@ const projects = [
     "id": 402,
     "category": "",
     "images": [
-      "assets/work/work(304).webp"
+      "assets/work/JOB (402).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4002,7 +4027,7 @@ const projects = [
     "id": 403,
     "category": "",
     "images": [
-      "assets/work/work(305).webp"
+      "assets/work/JOB (403).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4012,7 +4037,7 @@ const projects = [
     "id": 404,
     "category": "",
     "images": [
-      "assets/work/work(306).webp"
+      "assets/work/JOB (404).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4022,7 +4047,7 @@ const projects = [
     "id": 405,
     "category": "",
     "images": [
-      "assets/work/work(307).webp"
+      "assets/work/JOB (405).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4032,7 +4057,7 @@ const projects = [
     "id": 406,
     "category": "",
     "images": [
-      "assets/work/work(308).webp"
+      "assets/work/JOB (406).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4042,7 +4067,7 @@ const projects = [
     "id": 407,
     "category": "",
     "images": [
-      "assets/work/work(309).webp"
+      "assets/work/JOB (407).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4052,7 +4077,7 @@ const projects = [
     "id": 408,
     "category": "",
     "images": [
-      "assets/work/work(31).webp"
+      "assets/work/JOB (408).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4062,7 +4087,7 @@ const projects = [
     "id": 409,
     "category": "",
     "images": [
-      "assets/work/work(310).webp"
+      "assets/work/JOB (409).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4072,7 +4097,7 @@ const projects = [
     "id": 410,
     "category": "",
     "images": [
-      "assets/work/work(311).webp"
+      "assets/work/JOB (410).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4082,7 +4107,7 @@ const projects = [
     "id": 411,
     "category": "",
     "images": [
-      "assets/work/work(312).webp"
+      "assets/work/JOB (411).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4092,7 +4117,7 @@ const projects = [
     "id": 412,
     "category": "",
     "images": [
-      "assets/work/work(313).webp"
+      "assets/work/JOB (412).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4102,7 +4127,7 @@ const projects = [
     "id": 413,
     "category": "",
     "images": [
-      "assets/work/work(314).webp"
+      "assets/work/JOB (413).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4112,7 +4137,7 @@ const projects = [
     "id": 414,
     "category": "",
     "images": [
-      "assets/work/work(315).webp"
+      "assets/work/JOB (414).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4122,7 +4147,7 @@ const projects = [
     "id": 415,
     "category": "",
     "images": [
-      "assets/work/work(316).webp"
+      "assets/work/JOB (415).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4132,7 +4157,7 @@ const projects = [
     "id": 416,
     "category": "",
     "images": [
-      "assets/work/work(317).webp"
+      "assets/work/JOB (416).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4142,7 +4167,7 @@ const projects = [
     "id": 417,
     "category": "",
     "images": [
-      "assets/work/work(318).webp"
+      "assets/work/JOB (417).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4152,7 +4177,7 @@ const projects = [
     "id": 418,
     "category": "",
     "images": [
-      "assets/work/work(319).webp"
+      "assets/work/JOB (418).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4162,7 +4187,7 @@ const projects = [
     "id": 419,
     "category": "",
     "images": [
-      "assets/work/work(32).webp"
+      "assets/work/JOB (419).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4172,7 +4197,7 @@ const projects = [
     "id": 420,
     "category": "",
     "images": [
-      "assets/work/work(320).webp"
+      "assets/work/JOB (420).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4182,7 +4207,7 @@ const projects = [
     "id": 421,
     "category": "",
     "images": [
-      "assets/work/work(321).webp"
+      "assets/work/JOB (421).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4192,7 +4217,7 @@ const projects = [
     "id": 422,
     "category": "",
     "images": [
-      "assets/work/work(322).webp"
+      "assets/work/JOB (422).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4202,7 +4227,7 @@ const projects = [
     "id": 423,
     "category": "",
     "images": [
-      "assets/work/work(323).webp"
+      "assets/work/JOB (423).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4212,7 +4237,7 @@ const projects = [
     "id": 424,
     "category": "",
     "images": [
-      "assets/work/work(324).webp"
+      "assets/work/JOB (424).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4222,7 +4247,7 @@ const projects = [
     "id": 425,
     "category": "",
     "images": [
-      "assets/work/work(325).webp"
+      "assets/work/JOB (425).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4232,7 +4257,7 @@ const projects = [
     "id": 426,
     "category": "",
     "images": [
-      "assets/work/work(326).webp"
+      "assets/work/JOB (426).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4242,7 +4267,7 @@ const projects = [
     "id": 427,
     "category": "",
     "images": [
-      "assets/work/work(327).webp"
+      "assets/work/JOB (427).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4252,7 +4277,7 @@ const projects = [
     "id": 428,
     "category": "",
     "images": [
-      "assets/work/work(328).webp"
+      "assets/work/JOB (428).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4262,7 +4287,7 @@ const projects = [
     "id": 429,
     "category": "",
     "images": [
-      "assets/work/work(329).webp"
+      "assets/work/JOB (429).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4272,7 +4297,7 @@ const projects = [
     "id": 430,
     "category": "",
     "images": [
-      "assets/work/work(33).webp"
+      "assets/work/JOB (430).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4282,7 +4307,7 @@ const projects = [
     "id": 431,
     "category": "",
     "images": [
-      "assets/work/work(330).webp"
+      "assets/work/JOB (431).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4292,7 +4317,7 @@ const projects = [
     "id": 432,
     "category": "",
     "images": [
-      "assets/work/work(331).webp"
+      "assets/work/JOB (432).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4302,7 +4327,7 @@ const projects = [
     "id": 433,
     "category": "",
     "images": [
-      "assets/work/work(332).webp"
+      "assets/work/JOB (433).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4312,7 +4337,7 @@ const projects = [
     "id": 434,
     "category": "",
     "images": [
-      "assets/work/work(333).webp"
+      "assets/work/JOB (434).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4322,7 +4347,7 @@ const projects = [
     "id": 435,
     "category": "",
     "images": [
-      "assets/work/work(334).webp"
+      "assets/work/JOB (435).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4332,7 +4357,7 @@ const projects = [
     "id": 436,
     "category": "",
     "images": [
-      "assets/work/work(335).webp"
+      "assets/work/JOB (436).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4342,7 +4367,7 @@ const projects = [
     "id": 437,
     "category": "",
     "images": [
-      "assets/work/work(336).webp"
+      "assets/work/JOB (437).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4352,7 +4377,7 @@ const projects = [
     "id": 438,
     "category": "",
     "images": [
-      "assets/work/work(337).webp"
+      "assets/work/JOB (438).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4362,7 +4387,7 @@ const projects = [
     "id": 439,
     "category": "",
     "images": [
-      "assets/work/work(338).webp"
+      "assets/work/JOB (439).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4372,7 +4397,7 @@ const projects = [
     "id": 440,
     "category": "",
     "images": [
-      "assets/work/work(339).webp"
+      "assets/work/JOB (440).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4382,7 +4407,7 @@ const projects = [
     "id": 441,
     "category": "",
     "images": [
-      "assets/work/work(34).webp"
+      "assets/work/JOB (441).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4392,7 +4417,7 @@ const projects = [
     "id": 442,
     "category": "",
     "images": [
-      "assets/work/work(340).webp"
+      "assets/work/JOB (442).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4402,7 +4427,7 @@ const projects = [
     "id": 443,
     "category": "",
     "images": [
-      "assets/work/work(341).webp"
+      "assets/work/JOB (443).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4412,7 +4437,7 @@ const projects = [
     "id": 444,
     "category": "",
     "images": [
-      "assets/work/work(342).webp"
+      "assets/work/JOB (444).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4422,7 +4447,7 @@ const projects = [
     "id": 445,
     "category": "",
     "images": [
-      "assets/work/work(343).webp"
+      "assets/work/JOB (445).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4432,7 +4457,7 @@ const projects = [
     "id": 446,
     "category": "",
     "images": [
-      "assets/work/work(344).webp"
+      "assets/work/JOB (446).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4442,7 +4467,7 @@ const projects = [
     "id": 447,
     "category": "",
     "images": [
-      "assets/work/work(345).webp"
+      "assets/work/JOB (447).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4452,7 +4477,7 @@ const projects = [
     "id": 448,
     "category": "",
     "images": [
-      "assets/work/work(346).webp"
+      "assets/work/JOB (448).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4462,7 +4487,7 @@ const projects = [
     "id": 449,
     "category": "",
     "images": [
-      "assets/work/work(347).webp"
+      "assets/work/JOB (449).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4472,7 +4497,7 @@ const projects = [
     "id": 450,
     "category": "",
     "images": [
-      "assets/work/work(348).webp"
+      "assets/work/JOB (450).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4482,7 +4507,7 @@ const projects = [
     "id": 451,
     "category": "",
     "images": [
-      "assets/work/work(349).webp"
+      "assets/work/JOB (451).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4492,7 +4517,7 @@ const projects = [
     "id": 452,
     "category": "",
     "images": [
-      "assets/work/work(35).webp"
+      "assets/work/JOB (452).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4502,7 +4527,7 @@ const projects = [
     "id": 453,
     "category": "",
     "images": [
-      "assets/work/work(350).webp"
+      "assets/work/JOB (453).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4512,7 +4537,7 @@ const projects = [
     "id": 454,
     "category": "",
     "images": [
-      "assets/work/work(351).webp"
+      "assets/work/JOB (454).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4522,7 +4547,7 @@ const projects = [
     "id": 455,
     "category": "",
     "images": [
-      "assets/work/work(352).webp"
+      "assets/work/JOB (455).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4532,7 +4557,7 @@ const projects = [
     "id": 456,
     "category": "",
     "images": [
-      "assets/work/work(353).webp"
+      "assets/work/JOB (456).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4542,7 +4567,7 @@ const projects = [
     "id": 457,
     "category": "",
     "images": [
-      "assets/work/work(354).webp"
+      "assets/work/JOB (457).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4552,7 +4577,7 @@ const projects = [
     "id": 458,
     "category": "",
     "images": [
-      "assets/work/work(355).webp"
+      "assets/work/JOB (458).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4562,7 +4587,7 @@ const projects = [
     "id": 459,
     "category": "",
     "images": [
-      "assets/work/work(356).webp"
+      "assets/work/JOB (459).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4572,7 +4597,7 @@ const projects = [
     "id": 460,
     "category": "",
     "images": [
-      "assets/work/work(357).webp"
+      "assets/work/JOB (460).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4582,7 +4607,7 @@ const projects = [
     "id": 461,
     "category": "",
     "images": [
-      "assets/work/work(358).webp"
+      "assets/work/JOB (461).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4592,7 +4617,7 @@ const projects = [
     "id": 462,
     "category": "",
     "images": [
-      "assets/work/work(359).webp"
+      "assets/work/JOB (462).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4602,7 +4627,7 @@ const projects = [
     "id": 463,
     "category": "",
     "images": [
-      "assets/work/work(36).webp"
+      "assets/work/JOB (463).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4612,7 +4637,7 @@ const projects = [
     "id": 464,
     "category": "",
     "images": [
-      "assets/work/work(360).webp"
+      "assets/work/JOB (464).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4622,7 +4647,7 @@ const projects = [
     "id": 465,
     "category": "",
     "images": [
-      "assets/work/work(361).webp"
+      "assets/work/JOB (465).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4632,7 +4657,7 @@ const projects = [
     "id": 466,
     "category": "",
     "images": [
-      "assets/work/work(362).webp"
+      "assets/work/JOB (466).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4642,7 +4667,7 @@ const projects = [
     "id": 467,
     "category": "",
     "images": [
-      "assets/work/work(363).webp"
+      "assets/work/JOB (467).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4652,7 +4677,7 @@ const projects = [
     "id": 468,
     "category": "",
     "images": [
-      "assets/work/work(364).webp"
+      "assets/work/JOB (468).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4662,7 +4687,7 @@ const projects = [
     "id": 469,
     "category": "",
     "images": [
-      "assets/work/work(365).webp"
+      "assets/work/JOB (469).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4672,7 +4697,7 @@ const projects = [
     "id": 470,
     "category": "",
     "images": [
-      "assets/work/work(366).webp"
+      "assets/work/JOB (470).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4682,7 +4707,7 @@ const projects = [
     "id": 471,
     "category": "",
     "images": [
-      "assets/work/work(367).webp"
+      "assets/work/JOB (471).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4692,7 +4717,7 @@ const projects = [
     "id": 472,
     "category": "",
     "images": [
-      "assets/work/work(368).webp"
+      "assets/work/JOB (472).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4702,7 +4727,7 @@ const projects = [
     "id": 473,
     "category": "",
     "images": [
-      "assets/work/work(369).webp"
+      "assets/work/JOB (473).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4712,7 +4737,7 @@ const projects = [
     "id": 474,
     "category": "",
     "images": [
-      "assets/work/work(37).webp"
+      "assets/work/JOB (474).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4722,7 +4747,7 @@ const projects = [
     "id": 475,
     "category": "",
     "images": [
-      "assets/work/work(370).webp"
+      "assets/work/JOB (475).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4732,7 +4757,7 @@ const projects = [
     "id": 476,
     "category": "",
     "images": [
-      "assets/work/work(371).webp"
+      "assets/work/JOB (476).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4742,7 +4767,7 @@ const projects = [
     "id": 477,
     "category": "",
     "images": [
-      "assets/work/work(372).webp"
+      "assets/work/JOB (477).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4752,7 +4777,7 @@ const projects = [
     "id": 478,
     "category": "",
     "images": [
-      "assets/work/work(373).webp"
+      "assets/work/JOB (478).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4762,7 +4787,7 @@ const projects = [
     "id": 479,
     "category": "",
     "images": [
-      "assets/work/work(374).webp"
+      "assets/work/JOB (479).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4772,7 +4797,7 @@ const projects = [
     "id": 480,
     "category": "",
     "images": [
-      "assets/work/work(375).webp"
+      "assets/work/JOB (480).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4782,7 +4807,7 @@ const projects = [
     "id": 481,
     "category": "",
     "images": [
-      "assets/work/work(376).webp"
+      "assets/work/JOB (481).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4792,7 +4817,7 @@ const projects = [
     "id": 482,
     "category": "",
     "images": [
-      "assets/work/work(377).webp"
+      "assets/work/JOB (482).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4802,7 +4827,7 @@ const projects = [
     "id": 483,
     "category": "",
     "images": [
-      "assets/work/work(378).webp"
+      "assets/work/JOB (483).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4812,7 +4837,7 @@ const projects = [
     "id": 484,
     "category": "",
     "images": [
-      "assets/work/work(379).webp"
+      "assets/work/JOB (484).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4822,7 +4847,7 @@ const projects = [
     "id": 485,
     "category": "",
     "images": [
-      "assets/work/work(38).webp"
+      "assets/work/JOB (485).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4832,7 +4857,7 @@ const projects = [
     "id": 486,
     "category": "",
     "images": [
-      "assets/work/work(380).webp"
+      "assets/work/JOB (486).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4842,7 +4867,7 @@ const projects = [
     "id": 487,
     "category": "",
     "images": [
-      "assets/work/work(381).webp"
+      "assets/work/JOB (487).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4852,7 +4877,7 @@ const projects = [
     "id": 488,
     "category": "",
     "images": [
-      "assets/work/work(382).webp"
+      "assets/work/JOB (488).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4862,7 +4887,7 @@ const projects = [
     "id": 489,
     "category": "",
     "images": [
-      "assets/work/work(383).webp"
+      "assets/work/JOB (489).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4872,7 +4897,7 @@ const projects = [
     "id": 490,
     "category": "",
     "images": [
-      "assets/work/work(384).webp"
+      "assets/work/JOB (490).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4882,7 +4907,7 @@ const projects = [
     "id": 491,
     "category": "",
     "images": [
-      "assets/work/work(385).webp"
+      "assets/work/JOB (491).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4892,7 +4917,7 @@ const projects = [
     "id": 492,
     "category": "",
     "images": [
-      "assets/work/work(386).webp"
+      "assets/work/JOB (492).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4902,7 +4927,7 @@ const projects = [
     "id": 493,
     "category": "",
     "images": [
-      "assets/work/work(387).webp"
+      "assets/work/JOB (493).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4912,7 +4937,7 @@ const projects = [
     "id": 494,
     "category": "",
     "images": [
-      "assets/work/work(388).webp"
+      "assets/work/JOB (494).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4922,7 +4947,7 @@ const projects = [
     "id": 495,
     "category": "",
     "images": [
-      "assets/work/work(389).webp"
+      "assets/work/JOB (495).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4932,7 +4957,7 @@ const projects = [
     "id": 496,
     "category": "",
     "images": [
-      "assets/work/work(39).webp"
+      "assets/work/JOB (496).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4942,7 +4967,7 @@ const projects = [
     "id": 497,
     "category": "",
     "images": [
-      "assets/work/work(390).webp"
+      "assets/work/JOB (497).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4952,7 +4977,7 @@ const projects = [
     "id": 498,
     "category": "",
     "images": [
-      "assets/work/work(391).webp"
+      "assets/work/JOB (498).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4962,7 +4987,7 @@ const projects = [
     "id": 499,
     "category": "",
     "images": [
-      "assets/work/work(392).webp"
+      "assets/work/JOB (499).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4972,7 +4997,7 @@ const projects = [
     "id": 500,
     "category": "",
     "images": [
-      "assets/work/work(393).webp"
+      "assets/work/JOB (500).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4982,7 +5007,7 @@ const projects = [
     "id": 501,
     "category": "",
     "images": [
-      "assets/work/work(394).webp"
+      "assets/work/JOB (501).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -4992,7 +5017,7 @@ const projects = [
     "id": 502,
     "category": "",
     "images": [
-      "assets/work/work(395).webp"
+      "assets/work/JOB (502).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5002,7 +5027,7 @@ const projects = [
     "id": 503,
     "category": "",
     "images": [
-      "assets/work/work(396).webp"
+      "assets/work/JOB (503).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5012,7 +5037,7 @@ const projects = [
     "id": 504,
     "category": "",
     "images": [
-      "assets/work/work(397).webp"
+      "assets/work/JOB (504).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5022,7 +5047,7 @@ const projects = [
     "id": 505,
     "category": "",
     "images": [
-      "assets/work/work(398).webp"
+      "assets/work/JOB (505).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5032,7 +5057,7 @@ const projects = [
     "id": 506,
     "category": "",
     "images": [
-      "assets/work/work(399).webp"
+      "assets/work/JOB (506).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5042,7 +5067,7 @@ const projects = [
     "id": 507,
     "category": "",
     "images": [
-      "assets/work/work(4).webp"
+      "assets/work/JOB (507).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5052,7 +5077,7 @@ const projects = [
     "id": 508,
     "category": "",
     "images": [
-      "assets/work/work(40).webp"
+      "assets/work/JOB (508).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5062,7 +5087,7 @@ const projects = [
     "id": 509,
     "category": "",
     "images": [
-      "assets/work/work(400).webp"
+      "assets/work/JOB (509).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5072,7 +5097,7 @@ const projects = [
     "id": 510,
     "category": "",
     "images": [
-      "assets/work/work(401).webp"
+      "assets/work/JOB (510).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5082,7 +5107,7 @@ const projects = [
     "id": 511,
     "category": "",
     "images": [
-      "assets/work/work(402).webp"
+      "assets/work/JOB (511).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5092,7 +5117,7 @@ const projects = [
     "id": 512,
     "category": "",
     "images": [
-      "assets/work/work(403).webp"
+      "assets/work/JOB (512).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5102,7 +5127,7 @@ const projects = [
     "id": 513,
     "category": "",
     "images": [
-      "assets/work/work(404).webp"
+      "assets/work/JOB (513).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5112,7 +5137,7 @@ const projects = [
     "id": 514,
     "category": "",
     "images": [
-      "assets/work/work(405).webp"
+      "assets/work/JOB (514).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5122,7 +5147,7 @@ const projects = [
     "id": 515,
     "category": "",
     "images": [
-      "assets/work/work(406).webp"
+      "assets/work/JOB (515).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5132,7 +5157,7 @@ const projects = [
     "id": 516,
     "category": "",
     "images": [
-      "assets/work/work(407).webp"
+      "assets/work/JOB (516).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5142,7 +5167,7 @@ const projects = [
     "id": 517,
     "category": "",
     "images": [
-      "assets/work/work(408).webp"
+      "assets/work/JOB (517).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5152,7 +5177,7 @@ const projects = [
     "id": 518,
     "category": "",
     "images": [
-      "assets/work/work(409).webp"
+      "assets/work/JOB (518).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5162,7 +5187,7 @@ const projects = [
     "id": 519,
     "category": "",
     "images": [
-      "assets/work/work(41).webp"
+      "assets/work/JOB (519).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5172,7 +5197,7 @@ const projects = [
     "id": 520,
     "category": "",
     "images": [
-      "assets/work/work(410).webp"
+      "assets/work/JOB (520).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5182,7 +5207,7 @@ const projects = [
     "id": 521,
     "category": "",
     "images": [
-      "assets/work/work(411).webp"
+      "assets/work/JOB (521).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5192,7 +5217,7 @@ const projects = [
     "id": 522,
     "category": "",
     "images": [
-      "assets/work/work(412).webp"
+      "assets/work/JOB (522).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5202,7 +5227,7 @@ const projects = [
     "id": 523,
     "category": "",
     "images": [
-      "assets/work/work(413).webp"
+      "assets/work/JOB (523).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5212,7 +5237,7 @@ const projects = [
     "id": 524,
     "category": "",
     "images": [
-      "assets/work/work(414).webp"
+      "assets/work/JOB (524).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5222,7 +5247,7 @@ const projects = [
     "id": 525,
     "category": "",
     "images": [
-      "assets/work/work(415).webp"
+      "assets/work/JOB (525).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5232,7 +5257,7 @@ const projects = [
     "id": 526,
     "category": "",
     "images": [
-      "assets/work/work(416).webp"
+      "assets/work/JOB (526).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5242,7 +5267,7 @@ const projects = [
     "id": 527,
     "category": "",
     "images": [
-      "assets/work/work(417).webp"
+      "assets/work/JOB (527).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5252,7 +5277,7 @@ const projects = [
     "id": 528,
     "category": "",
     "images": [
-      "assets/work/work(418).webp"
+      "assets/work/JOB (528).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5262,7 +5287,7 @@ const projects = [
     "id": 529,
     "category": "",
     "images": [
-      "assets/work/work(419).webp"
+      "assets/work/JOB (529).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5272,7 +5297,7 @@ const projects = [
     "id": 530,
     "category": "",
     "images": [
-      "assets/work/work(42).webp"
+      "assets/work/JOB (530).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5282,7 +5307,7 @@ const projects = [
     "id": 531,
     "category": "",
     "images": [
-      "assets/work/work(420).webp"
+      "assets/work/JOB (531).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5292,7 +5317,7 @@ const projects = [
     "id": 532,
     "category": "",
     "images": [
-      "assets/work/work(421).webp"
+      "assets/work/JOB (532).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5302,7 +5327,7 @@ const projects = [
     "id": 533,
     "category": "",
     "images": [
-      "assets/work/work(422).webp"
+      "assets/work/JOB (533).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5312,7 +5337,7 @@ const projects = [
     "id": 534,
     "category": "",
     "images": [
-      "assets/work/work(423).webp"
+      "assets/work/JOB (534).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5322,7 +5347,7 @@ const projects = [
     "id": 535,
     "category": "",
     "images": [
-      "assets/work/work(424).webp"
+      "assets/work/JOB (535).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5332,7 +5357,7 @@ const projects = [
     "id": 536,
     "category": "",
     "images": [
-      "assets/work/work(425).webp"
+      "assets/work/JOB (536).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5342,7 +5367,7 @@ const projects = [
     "id": 537,
     "category": "",
     "images": [
-      "assets/work/work(426).webp"
+      "assets/work/JOB (537).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5352,7 +5377,7 @@ const projects = [
     "id": 538,
     "category": "",
     "images": [
-      "assets/work/work(427).webp"
+      "assets/work/JOB (538).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5362,7 +5387,7 @@ const projects = [
     "id": 539,
     "category": "",
     "images": [
-      "assets/work/work(428).webp"
+      "assets/work/JOB (539).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5372,7 +5397,7 @@ const projects = [
     "id": 540,
     "category": "",
     "images": [
-      "assets/work/work(429).webp"
+      "assets/work/JOB (540).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5382,7 +5407,7 @@ const projects = [
     "id": 541,
     "category": "",
     "images": [
-      "assets/work/work(43).webp"
+      "assets/work/JOB (541).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5392,7 +5417,7 @@ const projects = [
     "id": 542,
     "category": "",
     "images": [
-      "assets/work/work(430).webp"
+      "assets/work/JOB (542).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5402,7 +5427,7 @@ const projects = [
     "id": 543,
     "category": "",
     "images": [
-      "assets/work/work(431).webp"
+      "assets/work/JOB (543).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5412,7 +5437,7 @@ const projects = [
     "id": 544,
     "category": "",
     "images": [
-      "assets/work/work(432).webp"
+      "assets/work/JOB (544).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5422,7 +5447,7 @@ const projects = [
     "id": 545,
     "category": "",
     "images": [
-      "assets/work/work(433).webp"
+      "assets/work/JOB (545).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5432,7 +5457,7 @@ const projects = [
     "id": 546,
     "category": "",
     "images": [
-      "assets/work/work(434).webp"
+      "assets/work/JOB (546).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5442,7 +5467,7 @@ const projects = [
     "id": 547,
     "category": "",
     "images": [
-      "assets/work/work(435).webp"
+      "assets/work/JOB (547).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5452,7 +5477,7 @@ const projects = [
     "id": 548,
     "category": "",
     "images": [
-      "assets/work/work(436).webp"
+      "assets/work/JOB (548).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5462,7 +5487,7 @@ const projects = [
     "id": 549,
     "category": "",
     "images": [
-      "assets/work/work(437).webp"
+      "assets/work/JOB (549).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5472,7 +5497,7 @@ const projects = [
     "id": 550,
     "category": "",
     "images": [
-      "assets/work/work(438).webp"
+      "assets/work/JOB (550).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5482,7 +5507,7 @@ const projects = [
     "id": 551,
     "category": "",
     "images": [
-      "assets/work/work(439).webp"
+      "assets/work/JOB (551).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5492,7 +5517,7 @@ const projects = [
     "id": 552,
     "category": "",
     "images": [
-      "assets/work/work(44).webp"
+      "assets/work/JOB (552).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5502,7 +5527,7 @@ const projects = [
     "id": 553,
     "category": "",
     "images": [
-      "assets/work/work(440).webp"
+      "assets/work/JOB (553).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5512,7 +5537,7 @@ const projects = [
     "id": 554,
     "category": "",
     "images": [
-      "assets/work/work(441).webp"
+      "assets/work/JOB (554).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5522,7 +5547,7 @@ const projects = [
     "id": 555,
     "category": "",
     "images": [
-      "assets/work/work(442).webp"
+      "assets/work/JOB (555).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5532,7 +5557,7 @@ const projects = [
     "id": 556,
     "category": "",
     "images": [
-      "assets/work/work(443).webp"
+      "assets/work/JOB (556).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5542,7 +5567,7 @@ const projects = [
     "id": 557,
     "category": "",
     "images": [
-      "assets/work/work(444).webp"
+      "assets/work/JOB (557).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5552,7 +5577,7 @@ const projects = [
     "id": 558,
     "category": "",
     "images": [
-      "assets/work/work(445).webp"
+      "assets/work/JOB (558).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5562,7 +5587,7 @@ const projects = [
     "id": 559,
     "category": "",
     "images": [
-      "assets/work/work(446).webp"
+      "assets/work/JOB (559).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5572,7 +5597,7 @@ const projects = [
     "id": 560,
     "category": "",
     "images": [
-      "assets/work/work(447).webp"
+      "assets/work/JOB (560).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5582,7 +5607,7 @@ const projects = [
     "id": 561,
     "category": "",
     "images": [
-      "assets/work/work(448).webp"
+      "assets/work/JOB (561).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5592,7 +5617,7 @@ const projects = [
     "id": 562,
     "category": "",
     "images": [
-      "assets/work/work(449).webp"
+      "assets/work/JOB (562).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5602,7 +5627,7 @@ const projects = [
     "id": 563,
     "category": "",
     "images": [
-      "assets/work/work(45).webp"
+      "assets/work/JOB (563).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5612,7 +5637,7 @@ const projects = [
     "id": 564,
     "category": "",
     "images": [
-      "assets/work/work(450).webp"
+      "assets/work/JOB (564).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5622,7 +5647,7 @@ const projects = [
     "id": 565,
     "category": "",
     "images": [
-      "assets/work/work(451).webp"
+      "assets/work/JOB (565).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5632,7 +5657,7 @@ const projects = [
     "id": 566,
     "category": "",
     "images": [
-      "assets/work/work(452).webp"
+      "assets/work/JOB (566).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5642,7 +5667,7 @@ const projects = [
     "id": 567,
     "category": "",
     "images": [
-      "assets/work/work(453).webp"
+      "assets/work/JOB (567).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5652,7 +5677,7 @@ const projects = [
     "id": 568,
     "category": "",
     "images": [
-      "assets/work/work(454).webp"
+      "assets/work/JOB (568).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5662,7 +5687,7 @@ const projects = [
     "id": 569,
     "category": "",
     "images": [
-      "assets/work/work(455).webp"
+      "assets/work/JOB (569).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5672,7 +5697,7 @@ const projects = [
     "id": 570,
     "category": "",
     "images": [
-      "assets/work/work(456).webp"
+      "assets/work/JOB (570).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5682,7 +5707,7 @@ const projects = [
     "id": 571,
     "category": "",
     "images": [
-      "assets/work/work(457).webp"
+      "assets/work/JOB (571).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5692,7 +5717,7 @@ const projects = [
     "id": 572,
     "category": "",
     "images": [
-      "assets/work/work(458).webp"
+      "assets/work/JOB (572).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5702,7 +5727,7 @@ const projects = [
     "id": 573,
     "category": "",
     "images": [
-      "assets/work/work(459).webp"
+      "assets/work/JOB (573).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5712,7 +5737,7 @@ const projects = [
     "id": 574,
     "category": "",
     "images": [
-      "assets/work/work(46).webp"
+      "assets/work/JOB (574).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5722,7 +5747,7 @@ const projects = [
     "id": 575,
     "category": "",
     "images": [
-      "assets/work/work(460).webp"
+      "assets/work/JOB (575).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5732,7 +5757,7 @@ const projects = [
     "id": 576,
     "category": "",
     "images": [
-      "assets/work/work(461).webp"
+      "assets/work/JOB (576).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5742,7 +5767,7 @@ const projects = [
     "id": 577,
     "category": "",
     "images": [
-      "assets/work/work(462).webp"
+      "assets/work/JOB (577).webp"
     ],
     "captionEn": "",
     "captionAr": ""
@@ -5752,1039 +5777,11 @@ const projects = [
     "id": 578,
     "category": "",
     "images": [
-      "assets/work/work(463).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 579,
-    "category": "",
-    "images": [
-      "assets/work/work(464).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 580,
-    "category": "",
-    "images": [
-      "assets/work/work(465).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 581,
-    "category": "",
-    "images": [
-      "assets/work/work(466).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 582,
-    "category": "",
-    "images": [
-      "assets/work/work(467).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 583,
-    "category": "",
-    "images": [
-      "assets/work/work(468).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 584,
-    "category": "",
-    "images": [
-      "assets/work/work(469).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 585,
-    "category": "",
-    "images": [
-      "assets/work/work(47).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 586,
-    "category": "",
-    "images": [
-      "assets/work/work(470).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 587,
-    "category": "",
-    "images": [
-      "assets/work/work(471).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 588,
-    "category": "",
-    "images": [
-      "assets/work/work(472).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 589,
-    "category": "",
-    "images": [
-      "assets/work/work(473).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 590,
-    "category": "",
-    "images": [
-      "assets/work/work(474).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 591,
-    "category": "",
-    "images": [
-      "assets/work/work(475).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 592,
-    "category": "",
-    "images": [
-      "assets/work/work(476).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 593,
-    "category": "",
-    "images": [
-      "assets/work/work(477).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 594,
-    "category": "",
-    "images": [
-      "assets/work/work(478).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 595,
-    "category": "",
-    "images": [
-      "assets/work/work(479).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 596,
-    "category": "",
-    "images": [
-      "assets/work/work(48).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 597,
-    "category": "",
-    "images": [
-      "assets/work/work(480).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 598,
-    "category": "",
-    "images": [
-      "assets/work/work(481).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 599,
-    "category": "",
-    "images": [
-      "assets/work/work(482).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 600,
-    "category": "",
-    "images": [
-      "assets/work/work(483).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 601,
-    "category": "",
-    "images": [
-      "assets/work/work(484).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 602,
-    "category": "",
-    "images": [
-      "assets/work/work(485).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 603,
-    "category": "",
-    "images": [
-      "assets/work/work(486).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 604,
-    "category": "",
-    "images": [
-      "assets/work/work(487).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 605,
-    "category": "",
-    "images": [
-      "assets/work/work(488).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 606,
-    "category": "",
-    "images": [
-      "assets/work/work(489).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 607,
-    "category": "",
-    "images": [
-      "assets/work/work(49).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 608,
-    "category": "",
-    "images": [
-      "assets/work/work(490).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 609,
-    "category": "",
-    "images": [
-      "assets/work/work(491).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 610,
-    "category": "",
-    "images": [
-      "assets/work/work(492).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 611,
-    "category": "",
-    "images": [
-      "assets/work/work(493).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 612,
-    "category": "",
-    "images": [
-      "assets/work/work(494).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 613,
-    "category": "",
-    "images": [
-      "assets/work/work(495).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 614,
-    "category": "",
-    "images": [
-      "assets/work/work(496).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 615,
-    "category": "",
-    "images": [
-      "assets/work/work(497).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 616,
-    "category": "",
-    "images": [
-      "assets/work/work(498).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 617,
-    "category": "",
-    "images": [
-      "assets/work/work(499).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 618,
-    "category": "",
-    "images": [
-      "assets/work/work(5).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 619,
-    "category": "",
-    "images": [
-      "assets/work/work(50).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 620,
-    "category": "",
-    "images": [
-      "assets/work/work(500).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 621,
-    "category": "",
-    "images": [
-      "assets/work/work(501).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 622,
-    "category": "",
-    "images": [
-      "assets/work/work(502).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 623,
-    "category": "",
-    "images": [
-      "assets/work/work(503).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 624,
-    "category": "",
-    "images": [
-      "assets/work/work(504).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 625,
-    "category": "",
-    "images": [
-      "assets/work/work(505).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 626,
-    "category": "",
-    "images": [
-      "assets/work/work(506).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 627,
-    "category": "",
-    "images": [
-      "assets/work/work(507).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 628,
-    "category": "",
-    "images": [
-      "assets/work/work(508).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 629,
-    "category": "",
-    "images": [
-      "assets/work/work(51).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 630,
-    "category": "",
-    "images": [
-      "assets/work/work(52).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 631,
-    "category": "",
-    "images": [
-      "assets/work/work(53).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 632,
-    "category": "",
-    "images": [
-      "assets/work/work(54).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 633,
-    "category": "",
-    "images": [
-      "assets/work/work(55).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 634,
-    "category": "",
-    "images": [
-      "assets/work/work(56).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 635,
-    "category": "",
-    "images": [
-      "assets/work/work(57).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 636,
-    "category": "",
-    "images": [
-      "assets/work/work(58).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 637,
-    "category": "",
-    "images": [
-      "assets/work/work(59).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 638,
-    "category": "",
-    "images": [
-      "assets/work/work(6).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 639,
-    "category": "",
-    "images": [
-      "assets/work/work(60).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 640,
-    "category": "",
-    "images": [
-      "assets/work/work(61).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 641,
-    "category": "",
-    "images": [
-      "assets/work/work(62).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 642,
-    "category": "",
-    "images": [
-      "assets/work/work(63).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 643,
-    "category": "",
-    "images": [
-      "assets/work/work(64).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 644,
-    "category": "",
-    "images": [
-      "assets/work/work(65).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 645,
-    "category": "",
-    "images": [
-      "assets/work/work(66).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 646,
-    "category": "",
-    "images": [
-      "assets/work/work(67).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 647,
-    "category": "",
-    "images": [
-      "assets/work/work(68).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 648,
-    "category": "",
-    "images": [
-      "assets/work/work(69).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 649,
-    "category": "",
-    "images": [
-      "assets/work/work(7).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 650,
-    "category": "",
-    "images": [
-      "assets/work/work(70).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 651,
-    "category": "",
-    "images": [
-      "assets/work/work(71).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 652,
-    "category": "",
-    "images": [
-      "assets/work/work(72).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 653,
-    "category": "",
-    "images": [
-      "assets/work/work(73).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 654,
-    "category": "",
-    "images": [
-      "assets/work/work(74).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 655,
-    "category": "",
-    "images": [
-      "assets/work/work(75).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 656,
-    "category": "",
-    "images": [
-      "assets/work/work(76).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 657,
-    "category": "",
-    "images": [
-      "assets/work/work(77).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 658,
-    "category": "",
-    "images": [
-      "assets/work/work(78).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 659,
-    "category": "",
-    "images": [
-      "assets/work/work(79).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 660,
-    "category": "",
-    "images": [
-      "assets/work/work(8).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 661,
-    "category": "",
-    "images": [
-      "assets/work/work(80).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 662,
-    "category": "",
-    "images": [
-      "assets/work/work(81).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 663,
-    "category": "",
-    "images": [
-      "assets/work/work(82).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 664,
-    "category": "",
-    "images": [
-      "assets/work/work(83).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 665,
-    "category": "",
-    "images": [
-      "assets/work/work(84).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 666,
-    "category": "",
-    "images": [
-      "assets/work/work(85).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 667,
-    "category": "",
-    "images": [
-      "assets/work/work(86).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 668,
-    "category": "",
-    "images": [
-      "assets/work/work(87).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 669,
-    "category": "",
-    "images": [
-      "assets/work/work(88).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 670,
-    "category": "",
-    "images": [
-      "assets/work/work(89).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 671,
-    "category": "",
-    "images": [
-      "assets/work/work(9).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 672,
-    "category": "",
-    "images": [
-      "assets/work/work(90).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 673,
-    "category": "",
-    "images": [
-      "assets/work/work(91).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 674,
-    "category": "",
-    "images": [
-      "assets/work/work(92).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 675,
-    "category": "",
-    "images": [
-      "assets/work/work(93).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 676,
-    "category": "",
-    "images": [
-      "assets/work/work(94).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 677,
-    "category": "",
-    "images": [
-      "assets/work/work(95).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 678,
-    "category": "",
-    "images": [
-      "assets/work/work(96).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 679,
-    "category": "",
-    "images": [
-      "assets/work/work(97).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 680,
-    "category": "",
-    "images": [
-      "assets/work/work(98).webp"
-    ],
-    "captionEn": "",
-    "captionAr": ""
-  },
-
-  {
-    "id": 681,
-    "category": "",
-    "images": [
-      "assets/work/work(99).webp"
+      "assets/work/JOB (578).webp"
     ],
     "captionEn": "",
     "captionAr": ""
   }
+
+  
 ];

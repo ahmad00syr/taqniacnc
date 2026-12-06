@@ -44,10 +44,18 @@ def load_projects():
         raise SystemExit(f'projects.js: invalid metadata: {exc}') from exc
 
 
+def photo_sort_key(path):
+    parts = re.split(r'(\d+)', path.name.casefold())
+    for index in range(1, len(parts), 2):
+        parts[index] = int(parts[index])
+    relative_path = path.relative_to(WORK).as_posix()
+    return parts, relative_path.casefold(), relative_path
+
+
 def gather_cards(projects):
     photos = {
         file.relative_to(ROOT).as_posix(): file
-        for file in sorted(WORK.rglob('*'), key=lambda path: (path.as_posix().casefold(), path.as_posix()))
+        for file in sorted(WORK.rglob('*'), key=photo_sort_key)
         if file.is_file() and file.suffix.lower() in EXTENSIONS
     }
     cards = []
@@ -72,6 +80,7 @@ def gather_cards(projects):
         }
         additions.append(project)
         cards.append((project, [photo]))
+    cards.sort(key=lambda card: photo_sort_key(card[1][0]))
     return cards, additions
 
 
