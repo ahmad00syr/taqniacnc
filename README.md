@@ -1,17 +1,36 @@
-# Taqnia CNC website
+# Taqnia CNC — Website Guide
 
-The Arabic homepage is at `index.html`. The English homepage is at `en/index.html`. Both are static pages and can be opened directly in a browser.
+Plain HTML/CSS/JS. No frameworks. Open `index.html` in a browser to preview.
 
-## Add photos and edit captions
+## Files
+| File | What it is |
+|---|---|
+| `index.html` | **Arabic** page (the main page of the site) |
+| `en/index.html` | **English** page |
+| `projects.js` | **Your jobs** — the only file you edit to add work |
+| `build.py` | Writes your jobs (photos + captions) into both pages' HTML |
+| `script.js` / `style.css` | Behaviour and design |
+| `sitemap.xml`, `robots.txt` | For Google / Bing / AI search |
+| `assets/` | Logos, your photo, `og-ar.jpg` / `og-en.jpg` (the card shown when the link is shared on Facebook / WhatsApp), `work/` (job photos) |
 
-1. Copy JPG, JPEG or WebP photos into `assets/work/` and run `python build.py`.
-2. Open `projects.js` and search for the filename. Fill in `captionEn` and `captionAr`. New photos start with blank captions. Set `category` to `woodworking` or `metalworking` if it should appear under a filter.
-3. Save `projects.js` and run `python build.py` again to publish the captions into both HTML pages.
+## Adding jobs (3 steps)
+1. Put the photos in `assets/work/` (descriptive names, ~1600px wide, under ~200KB).
+2. Copy a block in `projects.js` and fill it in (keep the "double quotes" and commas).
+3. Run `python3 build.py` — this writes every caption into the HTML so Google, Facebook,
+   WhatsApp and AI tools can read it without running JavaScript.
 
-The builder adds new entries without replacing existing captions or photo groups. If you remove a photo from disk, its entry stays in `projects.js` so you can restore the photo later at the same path.
+Forgot step 3? Visitors still see the new job (the page draws it from `projects.js`);
+only search engines see it later. Don't have Python? Just send me the photos and
+captions and I'll rebuild it.
 
-The browser shows 12 cards initially and adds up to 24 per click. Originals load as visitors scroll and open in the photo viewer. The static gallery and original-photo links are available without JavaScript. You can omit the old `assets/work-thumbs/` folder from uploads.
+## Editing text
+Text is written directly in the HTML (that is what lets Google and AI read it).
+Change a sentence in **both** `index.html` (Arabic) and `en/index.html` (English).
 
-## Publish
+## Domain
+The files assume `https://taqniacnc.com`. If you buy a different domain, search & replace it in
+`index.html`, `en/index.html`, `sitemap.xml`, `robots.txt`.
 
-Upload the contents of this folder, preserving the folder structure, to your static host. The site URLs and sitemap use `https://taqniacnc.com`.
+## Publishing
+Netlify (drag the folder onto netlify.com/drop), GitHub Pages, or any shared hosting
+(upload the folder contents to `public_html`).
