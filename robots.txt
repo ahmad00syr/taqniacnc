@@ -1,0 +1,5 @@
+# Everyone (search engines and AI search/answer bots) is welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://taqniacnc.com/sitemap.xml
