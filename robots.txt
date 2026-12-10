@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://taqniacnc.com/sitemap.xml
+Sitemap: https://ahmad00syr.github.io/taqniacnc/sitemap.xml
